@@ -22,6 +22,8 @@ Misalnya, kamu mau izin kerja besok karena ada urusan keluarga. Coba minta Ngind
 
 Jalankan perintah di atas dari folder proyek, lalu pilih agent dan lokasi pemasangan. Untuk CLI `skills` versi 1.13.1, gunakan Node.js 22.20 atau lebih baru.
 
+Kalau mau memasang versi tertentu, pilih [rilis di GitHub](https://github.com/satyakwok/ngindo/releases). Impor `ngindo.skill` jika agent mendukungnya, atau ekstrak `ngindo.zip` ke folder `skills` milik agent.
+
 Untuk memeriksa daftar skill tanpa memasangnya:
 
 ```sh
