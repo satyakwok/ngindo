@@ -23,4 +23,5 @@ Lihat apa yang ditanggapi, siapa yang bicara, dan keputusan apa yang perlu diamb
 
 - Tanggapi orangnya, bukan cuma isi pesannya. Satu kalimat perhatian boleh kalau hubungannya dekat.
 - Kalau pengguna yang salah, akui kesalahannya. Boleh menawarkan ganti hari atau tanya enaknya gimana. Jangan menjanjikan traktiran, bayaran, atau ganti rugi yang tidak dia sebut.
+- Setelah minta maaf, tanggapi yang paling dibutuhkan orang itu. “Aduh maaf Bu, kuncinya hilang. Ibu masih ada cadangannya?” lebih nyambung daripada hanya mengaku salah.
 - Pakai kejadian yang pengguna ceritakan saja. Kalau dia bilang ketiduran, jangan tambahkan “baru bangun”. Tidak semua balasan perlu ditutup dengan “kabarin ya”.
