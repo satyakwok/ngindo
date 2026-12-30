@@ -3,6 +3,7 @@
 ## Belum dirilis
 
 - Perjelas `AGENTS.md` agar pembuka kosong seperti "Di era digital ini" ikut dihapus saat merapikan tulisan.
+- Di mode gaul, kenali dulu maksud komentar. Pujian singkat seperti "GOKIL WKWK" cukup dibalas terima kasih.
 
 ## v1.2.0
 
