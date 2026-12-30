@@ -103,6 +103,12 @@ Saat semua soal dikirim sekaligus dalam satu permintaan JSON, Luna masih menamba
 
 </details>
 
+### Instruksi singkat untuk aplikasi chat
+
+Isi `AGENTS.md` dikirim sebagai instruksi khusus bersama satu permintaan per panggilan lewat API, tanpa riwayat. Modelnya Claude Sonnet, Opus, dan Haiku. Versi pertama masih menghasilkan janji "nanti gw kabarin", detail "dibuat di dapur rumah", dan pesan moral yang diparafrasakan. Setelah aturannya diperjelas, sepuluh permintaan dijalankan dua kali di tiap model. Dalam tinjauan manual terbuka, 57 dari 60 jawaban diterima. Tiga sisanya dari Haiku: menambahkan "hari ini", menghilangkan perasaan yang disebut pengguna, dan menulis "belum gw mutusin".
+
+Skill lengkap juga dicoba di Claude Code dengan Sonnet, satu kali per permintaan. Skill terpanggil tanpa disebut untuk balasan chat dan caption, tetapi tidak untuk satu terjemahan pendek. Caption itu masih menambahkan ajakan membeli. Pengaturan di aplikasi chat belum diuji langsung.
+
 ## Uji eksploratif V2.1
 
 Pembanding: V2 pada `d9d892f`. Setiap versi membaca 20 prompt dalam satu sesi tersendiri. Hasil dalam satu sesi bisa saling memengaruhi. Peninjauan contoh dilakukan dengan mengetahui versi. Angka kelulusan otomatis hanya mengukur kelengkapan keluaran dan literal yang ditandai.
