@@ -40,6 +40,31 @@ Contoh ini dari [uji penyuntingan](docs/benchmark.md#uji-slop) pada satu model A
 
 ## Pakai di chatbot
 
+### Atur sekali agar berlaku di chat baru
+
+Pilih cara yang tersedia di akunmu. Mengunjungi repo atau membuka aplikasi tidak otomatis memasang Ngindo. Ulangi pengaturan untuk setiap aplikasi dan akun.
+
+**Kalau bisa mengunggah skill**, ambil `ngindo.zip` jika tersedia di [rilis yang kamu pilih](https://github.com/satyakwok/ngindo/releases). Kamu juga bisa membuat ZIP dari folder `skills/ngindo` di salinan lokal repo. Pastikan di dalam ZIP ada `ngindo/SKILL.md` beserta seluruh isi folder `ngindo`.
+
+- [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude): unggah ZIP lewat **Plugins** atau **Customize > Skills**, lalu pastikan Ngindo aktif. Fitur ini memerlukan eksekusi kode.
+- [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt): jika tersedia, pilih **Skills > Add > Upload from your computer**. Setelah pemeriksaan selesai, pastikan Ngindo terpasang.
+
+Aplikasi bisa memilih skill saat tugasnya sesuai. Pilihan ini bergantung pada aplikasi, izin akun, dan pengaturan organisasi. Kalau paket sudah terpasang, cek versinya sebelum mengunggah ulang.
+
+**Kalau ada kolom instruksi untuk semua chat**, salin isi [AGENTS.md](AGENTS.md) ke kolom itu, gabungkan dengan instruksi lama, lalu simpan. Isinya bisa dipakai sendiri atau mengarahkan aplikasi ke skill yang sudah terpasang. Menempelkan teks saja hanya memberi aturan dasar.
+
+| Aplikasi | Tempat menyimpan instruksi |
+|---|---|
+| [ChatGPT](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) | Settings > Personalization > Custom instructions |
+| [Gemini](https://support.google.com/gemini/answer/16598625) | Settings > Personal Intelligence atau Personal context > Instructions for Gemini. Tidak berlaku di Gems dan Live. |
+| [Microsoft 365 Copilot](https://support.microsoft.com/en-US/Microsoft-365-Copilot/customize-how-microsoft-365-copilot-responds-to-you) | Settings > Personalization > Custom instructions |
+| [Perplexity](https://www.perplexity.ai/help-center/en/articles/10352993-account-settings) | Settings > Personalization > Custom instructions |
+| Aplikasi lain | Cari instruksi khusus yang berlaku untuk seluruh akun. Kalau hanya tersedia di proyek, buka chat baru di proyek itu. |
+
+Untuk mencoba, buka chat baru tanpa lampiran dan tulis: “Bales Rani yang ngajak gw ikut bazar. Gw belum mutusin.” Contoh hasil: “Ran, gw belum mutusin ikut atau nggak.” Cek apakah jawabannya menjaga gaya dan tidak menambahkan janji. Untuk memastikan skill benar-benar dipanggil, cek indikator penggunaan skill jika tersedia.
+
+### Pakai untuk satu percakapan
+
 1. Buka chat baru. Kalau aplikasi menerima lampiran teks, unggah [ngindo.txt](chat/ngindo.txt) yang memuat 13 mode dan rujukannya. Kalau tidak, salin [ngindo-ringkas.txt](chat/ngindo-ringkas.txt) ke chat. Versi ringkas hanya memuat aturan inti. Saat menempel, cukup salin sampai sebelum `===== LICENSE =====`.
 2. Kirim permintaan bersama panduannya. Misalnya: “Pakai Ngindo. Balas teman yang minta tukar jadwal. Aku belum memutuskan.”
 3. Kalau lampiran tidak terbaca, tempel versi ringkas. Untuk aplikasi dengan kolom instruksi khusus, kamu juga bisa menempelkan panduan di sana.
@@ -84,6 +109,24 @@ ngindo/
 </details>
 
 Cek apakah `ngindo` muncul di daftar skill. Kalau belum, pastikan `SKILL.md` ada langsung di `skills/ngindo/`. Untuk melepasnya, pindahkan folder `ngindo` ke luar folder `skills`.
+
+## Satu panduan untuk beberapa agent
+
+Setelah memasang Ngindo, salin [AGENTS.md](AGENTS.md) ke folder utama proyekmu. Kalau file itu sudah ada, tambahkan bagian **Bahasa Indonesia** saja. Pemasangan skill tidak menyalin instruksi proyek ini secara otomatis.
+
+- [Codex](https://developers.openai.com/codex/guides/agents-md/) dan [OpenCode](https://opencode.ai/docs/rules/) membaca `AGENTS.md` sebagai instruksi proyek.
+- [Claude Code](https://code.claude.com/docs/en/memory#agents-md) secara bawaan membaca `AGENTS.md` jika tidak ada `CLAUDE.md` atau `CLAUDE.local.md` di folder kerja atau folder induknya. Kalau proyek sudah memakai `CLAUDE.md` di folder utama, tambahkan `@AGENTS.md` di dalamnya untuk memuat panduan yang sama.
+- [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) memakai `GEMINI.md` secara bawaan. Agar membaca `AGENTS.md` juga, gabungkan pengaturan berikut ke `.gemini/settings.json`. Pertahankan nama file lain yang sudah ada di daftar.
+
+```json
+{
+  "context": {
+    "fileName": ["AGENTS.md", "GEMINI.md"]
+  }
+}
+```
+
+Kalau agent lain tidak membaca `AGENTS.md`, arahkan pengaturan instruksi proyeknya ke file tersebut jika didukung.
 
 ## Coba dulu
 

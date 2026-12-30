@@ -16,6 +16,12 @@ def contents(folder):
 
 
 class PackageTest(unittest.TestCase):
+    def test_shared_instructions(self):
+        text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
+        self.assertLessEqual(len(text), 1500)
+        self.assertIn("`skills/ngindo/SKILL.md`", text)
+        self.assertIn("`ngindo`", text)
+
     def test_chat_guides(self):
         files = dict(guides())
         for name, text in files.items():
