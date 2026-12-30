@@ -1,6 +1,8 @@
 # Catatan perubahan
 
-## Belum dirilis
+## v1.1.0
+
+Ngindo sekarang lebih hati-hati saat membalas chat dan komentar atas nama pengguna. Jumlah mode dan cara pasang tidak berubah.
 
 - Tambahkan 260 kasus uji konteks dalam 130 pasang. Tiap pasang memakai kerangka permintaan yang sama dengan konteks berbeda. ID dan isi 260 kasus sebelumnya tetap sama.
 - Perjelas cara membalas di mode gaul: "wkwk" bukan pembuka otomatis, keluhan diakui tanpa tertawa, dan balasan berhenti tanpa ajakan atau info yang tidak ditanya.
