@@ -1,6 +1,8 @@
 # Catatan perubahan
 
-## Belum dirilis
+## v1.2.1
+
+Perbaikan untuk balasan komentar dan penyuntingan. Jumlah mode dan cara pasang tidak berubah.
 
 - Perjelas `AGENTS.md` agar pembuka kosong seperti "Di era digital ini" ikut dihapus saat merapikan tulisan.
 - Di mode gaul, kenali dulu maksud komentar. Pujian singkat seperti "GOKIL WKWK" cukup dibalas terima kasih.
