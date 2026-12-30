@@ -1,37 +1,72 @@
 # Ngindo
 
-Ngindo adalah skill untuk menulis dalam bahasa Indonesia sesuai situasi dan pembacanya. Kamu juga bisa memakainya untuk menyunting teks atau menerjemahkan dari bahasa Inggris ke bahasa Indonesia dan sebaliknya.
+Ngindo membantu kamu menulis dalam bahasa Indonesia dengan gaya yang pas buat pembacanya.
 
-Misalnya, kamu bilang:
+Misalnya, kamu minta:
 
 > Bro, bikinin pesan izin buat besok. Gw ada urusan keluarga.
 
-Kalau pesannya buat teman satu tim:
+**Buat teman satu tim:**
 
 > Besok gw izin ya, ada urusan keluarga.
 
-Kalau buat HR:
+**Buat HR:**
 
 > Saya ingin mengajukan izin tidak masuk kerja besok karena ada urusan keluarga. Terima kasih.
 
-Kamu bisa tetap ngobrol santai dengan agent. Cukup sebutkan siapa yang akan membaca tulisannya.
+Kamu juga bisa pakai Ngindo untuk merapikan tulisan atau menerjemahkan teks dari bahasa Inggris ke bahasa Indonesia dan sebaliknya.
 
-**V2 belum dirilis.** [Instalasi](#instalasi) · [13 mode](#mode) · [Status pengujian](#status-pengujian)
+## Cara pasang
 
-## Penggunaan
+Pakai agent yang mendukung Agent Skills. Cek dulu lokasi folder `skills` di dokumentasi agent yang kamu pakai.
 
-Setelah Ngindo terpasang, coba salah satu permintaan ini:
+```sh
+git clone https://github.com/satyakwok/ngindo.git
+cd ngindo
+sh pasang.sh /path/absolut/ke/skills
+```
+
+Ganti `/path/absolut/ke/skills` dengan lokasi folder tadi. Skrip akan membuat folder `ngindo` di dalamnya. Kalau folder `ngindo` sudah ada, skrip berhenti supaya salinan lama tetap utuh.
+
+<details>
+<summary>Pasang manual tanpa skrip</summary>
+
+Buat folder `ngindo` di dalam folder `skills`. Salin file dan folder berikut dari repo:
+
+```text
+ngindo/
+├── LICENSE
+├── SKILL.md
+├── gaya/
+├── rujukan/
+├── terjemah.md
+└── terjemah/
+```
+
+</details>
+
+Cek apakah `ngindo` muncul di daftar skill. Kalau belum, pastikan `SKILL.md` ada langsung di `skills/ngindo/`. Untuk melepasnya, pindahkan folder `ngindo` ke luar folder `skills`.
+
+## Coba dulu
+
+Langsung bilang apa yang kamu butuhkan dan siapa yang akan membacanya. Kalau sudah tahu gaya yang kamu mau, sebutkan modenya.
 
 | Permintaan | Contoh hasil |
 |---|---|
 | Ngindo, bakukan "silahkan antri disini" | Silakan antre di sini. |
-| Mode developer + slow, jelaskan `401` | Server belum menerima kredensial yang valid. |
+| Mode developer + slow, jelasin `401` | Server belum bisa memastikan siapa kamu. Coba cek apakah kamu sudah login. |
 | Terjemahkan "Pembayaran belum diterima" ke Inggris | Payment hasn't been received yet. |
-| Mode professional: tolak perubahan harga tanpa memberi alasan | Maaf, kami belum bisa menyetujui perubahan harga tersebut. |
+| Mode professional, tolak perubahan harga tanpa memberi alasan | Maaf, kami belum bisa menyetujui harga baru ini. |
 
-Contoh hasil di atas bersifat ilustratif. Cara memanggil skill bergantung pada agent.
+Mau mengikuti gaya tulisanmu sendiri? Beri contoh dan pisahkan dari pesan yang ingin kamu tulis.
 
-## Mode
+> Pakai mode custom. Biasanya gw nulis “gw cek ya” atau “udah gw kirim tadi”. Sekarang bilang ke temen gw kalau besok ada kabar.
+
+Contoh hasil:
+
+> besok gw kasih kabar ya
+
+## Pilih mode
 
 | Nama | Kegunaan |
 |---|---|
@@ -49,41 +84,13 @@ Contoh hasil di atas bersifat ilustratif. Cara memanggil skill bergantung pada a
 | `storytelling` | Narasi dan dialog |
 | `custom` | Menyesuaikan gaya dari contoh |
 
-Kalau kamu menyebut mode, Ngindo mengikuti pilihanmu. Kamu bisa menggabungkan mode yang cocok. Kalau dua pilihan bertentangan untuk bagian yang sama, pilihan terakhir berlaku.
-
-Untuk `custom`, pisahkan contoh gaya dari isi pesan baru:
-
-> Contoh gaya gw: “gw cek ya”. Sekarang bilang kalau besok ada kabar.
-
-## Instalasi
-
-Tentukan folder skill sesuai dokumentasi agent dan versinya. Dari root repo, untuk memasang salinan baru:
-
-```sh
-sh pasang.sh /path/absolut/ke/skills
-```
-
-Skrip membuat folder `ngindo/` dan berhenti jika folder itu sudah ada. Kalau penyalinan gagal, periksa apakah ada file yang belum tersalin.
-
-Untuk instalasi manual, buat folder `ngindo/` di dalam folder skill agent. Salin file dan folder berikut tanpa mengubah susunannya:
-
-```text
-ngindo/
-├── LICENSE
-├── SKILL.md
-├── gaya/
-├── rujukan/
-├── terjemah.md
-└── terjemah/
-```
-
-Periksa daftar skill, coba satu mode dan satu terjemahan, lalu periksa apakah agent membaca modul yang sesuai. Untuk melepas instalasi manual, pindahkan hanya salinan yang tadi dibuat ke luar jalur pencarian agent.
+Kamu bisa menggabungkan mode, misalnya `academic + kbbi` untuk menyunting abstrak. Kalau dua mode bertentangan untuk bagian yang sama, Ngindo mengikuti pilihan terakhir.
 
 ## Status pengujian
 
-Ngindo tersedia sebagai skill mandiri. Instalasi dan pemanggilan otomatis di berbagai agent belum diuji langsung. Rujukan daerah masih perlu verifikasi penutur dan sumber.
+V2 masih dalam pengembangan. Skrip pemasangan dan pemanggilan otomatis di berbagai agent belum diuji langsung. Arti dan penggunaan istilah daerah masih perlu dicek bersama penutur setempat.
 
-Dari [240 kasus uji](docs/benchmark.md), 24 prompt pengembangan dicoba tanpa Ngindo dan dengan V2. Kedua kelompok lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 menjadi 190 kata. Sampel ini belum cukup untuk menyimpulkan kualitas bahasa secara keseluruhan.
+Dari [240 kasus uji](docs/benchmark.md), kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
 
 ## Ikut berkontribusi
 
@@ -91,10 +98,6 @@ Ketemu kalimat yang terasa aneh? Kirim contoh permintaan, jawaban yang kamu dapa
 
 [Panduan kontribusi](CONTRIBUTING.md) · [Kode etik](CODE_OF_CONDUCT.md) · [Catatan perubahan](CHANGELOG.md)
 
-## English quick start
-
-Ngindo adapts Indonesian writing to the audience and translates between Indonesian and English. Copy the files and folders listed above into a new `ngindo/` directory under your agent's skills folder. Try “Translate ‘belum dikirim’ into English” or “Use Ngindo professional for an Indonesian payment reminder.” Client support is still being tested.
-
 ## Lisensi
 
-[MIT](LICENSE) © 2026 Satya Kwik Pianto.
+[MIT](LICENSE) © 2026 satyakwok dan para kontributor Ngindo.
