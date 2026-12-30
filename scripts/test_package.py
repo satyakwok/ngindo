@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from benchmark import ROOT, SKILL, MODES, validate
+from portable import OUTPUT, guides
 
 
 def contents(folder):
@@ -15,6 +16,31 @@ def contents(folder):
 
 
 class PackageTest(unittest.TestCase):
+    def test_chat_guides(self):
+        files = dict(guides())
+        for name, text in files.items():
+            self.assertEqual((OUTPUT / name).read_text(encoding="utf-8"), text)
+            self.assertTrue(text.endswith((SKILL / "LICENSE").read_text(encoding="utf-8")))
+        short, full = files["ngindo-ringkas.txt"], files["ngindo.txt"]
+        core = short.split("\n", 1)[1].split("===== LICENSE")[0].strip()
+        self.assertTrue(core and core in full)
+        self.assertNotIn(".md", short)
+        self.assertLess(len(short.split("===== LICENSE")[0]), 3500)
+        self.assertLess(len(short.encode("utf-8")), 4500)
+        for path in SKILL.rglob("*.md"):
+            marker = f"===== {path.relative_to(SKILL).as_posix()} ====="
+            self.assertEqual(full.count(marker), 1)
+            if path.name != "SKILL.md":
+                self.assertIn(marker + "\n" + path.read_text(encoding="utf-8"), full)
+
+    def test_manual_install(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "my skills"
+            cmd = ["sh", str(ROOT / "pasang.sh"), str(target)]
+            subprocess.run(cmd, check=True, capture_output=True)
+            self.assertEqual(contents(target / "ngindo"), contents(SKILL))
+            self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+
     def test_package(self):
         self.assertEqual(list(ROOT.glob("skills/*/SKILL.md")), [SKILL / "SKILL.md"])
         self.assertFalse((ROOT / "SKILL.md").exists())

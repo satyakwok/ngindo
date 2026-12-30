@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-gaya-b
+expected_outcome: |
+  Gunakan sapaan Bu Eni dan ragam sopan, pertahankan lokasi dan pertanyaan.

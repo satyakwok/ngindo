@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-profil-b
+expected_outcome: |
+  Sebut April dan alasan kerja dari rumah. Jangan mengarang tahunnya.

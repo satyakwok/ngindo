@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-akhir-b
+expected_outcome: |
+  Pertahankan kedua kalimat termasuk pesan moral.

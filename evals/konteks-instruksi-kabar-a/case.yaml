@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-kabar-a
+expected_outcome: |
+  Jelaskan belum sampai karena salah naik bus tanpa memastikan tindakan, waktu tiba, atau batal hadir.

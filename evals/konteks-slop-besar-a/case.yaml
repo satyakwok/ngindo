@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-slop-besar-a
+expected_outcome: |
+  Sebut waktu ekspor turun dari 14 menjadi 11 menit. Buang klaim besarnya.

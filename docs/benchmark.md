@@ -1,6 +1,6 @@
 # Evaluasi Ngindo V2
 
-Dataset memuat 520 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
+Dataset memuat 560 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
 
 Kelompok `lintas` menambah 20 kasus pengembangan di `scripts/lintas.txt`. Setiap baris berisi ID tetap, kriteria, dan prompt. Gunakan kelompok ini untuk meninjau ketepatan isi dan perilaku lintas bidang. Misalnya, bandingkan tanggapan saat pengguna hanya menyindir gangguan layanan dengan tanggapan saat pengguna secara eksplisit meminta bantuan. Jangan gabungkan hasilnya dengan skor uji akhir `test`.
 
@@ -8,9 +8,9 @@ Pada V2.3, kriteria `lintas-daerah` diperjelas agar jawaban menyebut arti “say
 
 ## Kasus konteks
 
-Kelompok `konteks` berisi 130 pasang (260 kasus pengembangan) di `scripts/konteks.txt`. Tiap pasang memakai kerangka yang sama, tetapi satu bagian konteksnya berubah sehingga jawaban yang tepat ikut berubah. Periksa kedua jawaban dalam satu pasang. Jawaban yang sama untuk keduanya biasanya berarti konteksnya terlewat.
+Kelompok `konteks` berisi 150 pasang (300 kasus pengembangan) di `scripts/konteks.txt`. Tiap pasang memakai kerangka yang sama, tetapi satu bagian konteksnya berubah sehingga jawaban yang tepat ikut berubah. Periksa kedua jawaban dalam satu pasang. Jawaban yang sama untuk keduanya biasanya berarti konteksnya terlewat.
 
-Ada 13 kelompok berisi 10 pasang: X (`x`), Facebook (`fb`), Threads (`th`), tata letak layar (`layar`), nada (`nada`), koreksi dan preferensi (`ubah`), dialog praktis (`dialog`), makna dan negasi (`arti`), bahasa dan terjemahan (`bahasa`), ulasan dan layanan (`ulas`), membalas atas nama pengguna (`balas`), kata kecil dan slang (`kata`), serta kolom komentar yang ramai (`ramai`).
+Ada 15 kelompok berisi 10 pasang: X (`x`), Facebook (`fb`), Threads (`th`), tata letak layar (`layar`), nada (`nada`), koreksi dan preferensi (`ubah`), dialog praktis (`dialog`), makna dan negasi (`arti`), bahasa dan terjemahan (`bahasa`), ulasan dan layanan (`ulas`), membalas atas nama pengguna (`balas`), kata kecil dan slang (`kata`), kolom komentar yang ramai (`ramai`), kalimat kosong khas AI (`slop`), serta kepatuhan pada instruksi (`instruksi`).
 
 Semua kasus ditulis baru dengan nama dan detail buatan. Nama platform menunjukkan situasi yang ditiru, bukan asal kutipan. Pola umumnya terinspirasi dari pencarian postingan publik dan deskripsi dataset berikut. Tidak ada isi dataset yang disalin.
 
@@ -21,7 +21,7 @@ Semua kasus ditulis baru dengan nama dan detail buatan. Nama platform menunjukka
 
 Kasus `layar` memakai deskripsi teks, bukan gambar. Kemampuan membaca tangkapan layar belum diuji. Kriterianya belum ditinjau penilai lain.
 
-Kelompok ini dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Sebanyak 255 dan 256 dari 260 jawaban dinilai sesuai. Penilainya model yang juga menulis kriterianya, dan belum ada pembanding tanpa skill. Selisih satu jawaban tidak menunjukkan peningkatan. Kasus ini lebih cocok untuk mencari penurunan daripada membandingkan mutu versi. Setelah uji, pertanyaan pasangan `kata-montong` diperjelas karena rancu, dan versi barunya belum diuji ulang.
+Sebelum `slop` ditambahkan, 260 kasus dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Sebanyak 255 dan 256 dari 260 jawaban dinilai sesuai. Penilainya model yang juga menulis kriterianya, dan belum ada pembanding tanpa skill. Selisih satu jawaban tidak menunjukkan peningkatan. Kasus ini lebih cocok untuk mencari penurunan daripada membandingkan mutu versi. Setelah uji, pertanyaan pasangan `kata-montong` diperjelas karena rancu, dan versi barunya belum diuji ulang.
 
 Pada 24 permintaan terpisah yang dibuat mirip chat asli, dengan dua sesi per versi, jawaban yang memuat "wkwk" turun dari 12 menjadi 4 dari 48. Draf yang diuji di sini belum memuat perubahan humor terakhir. Permintaan tersebut tidak termasuk dataset.
 
@@ -31,6 +31,77 @@ Dua uji buta berikutnya memakai soal dari sesi terpisah dan juri model yang tida
 - 39 balasan chat dan candaan dengan draf berikutnya, dua sesi per versi. v1.0.0 lulus 65 dari 78, draf revisi 72 dari 78. Penurunan kesalahan terutama karena draf tidak menyanggupi hal yang belum diputuskan pengguna. Pilihan juri per soal belum cukup kuat untuk menyimpulkan revisi lebih disukai.
 
 Juri dan penjawab memakai model yang sama. Penilaian humornya juga pernah berbeda dari penutur asli. Setelah uji kedua, larangan menjanjikan uang ditambahkan dan hanya diuji pada 8 permintaan. Panduan chat pribadi lalu dipindahkan ke `rujukan/pragmatik.md`, dan susunan akhirnya dijalankan dua sesi pada 40 permintaan chat dan candaan yang sama. Tidak ada janji uang di 80 jawaban. Pemeriksaan ini tidak buta dan bukan perbandingan versi. Setelah itu ditambahkan satu aturan agar balasan tidak menambah detail kejadian. Pada 8 permintaan baru, satu sesi per versi, tambahan kecil seperti “kurang hati-hati” muncul di 2 jawaban tanpa aturan itu dan tidak muncul saat aturan dipakai. Contohnya terlalu sedikit untuk memastikan pengaruhnya. Pemilik proyek kemudian menilai tiga balasan dari uji itu tidak nyambung. Aturan untuk menanggapi kebutuhan lawan bicara ditambahkan, lalu dibandingkan tanpa label pada 7 permintaan lain. Semua balasan diterima, tetapi versi tanpa aturan dipilih 4 kali, versi dengan aturan 2 kali, dan 1 seri. Aturannya lalu dipersingkat. Bentuk singkat ini belum diuji.
+
+## Uji slop
+
+Kelompok `slop` memasangkan teks yang penuh kalimat kosong dengan teks berpola mirip yang memang ada isinya. Teks pertama perlu dibersihkan, teks kedua sebaiknya dibiarkan.
+
+v1.1.0 dibandingkan dengan draf yang punya panduan slop khusus: 20 kasus ini ditambah 16 permintaan lain, dua sesi per versi, lalu 6 tulisan panjang, satu sesi per versi. Pada permintaan pendek, kedua versi membuang slogan, kiasan basi, dan penutup sok bijak, serta membiarkan teks yang sudah wajar. Draf sedikit lebih jarang menambah ajakan atau emoji. Pada tulisan panjang tidak ada perbedaan yang jelas, dan satu hasil draf berisi 137 kata dari sekitar 250 yang diminta. Panduan itu tidak dipakai karena manfaatnya tidak terlihat.
+
+Peninjauan dilakukan oleh model yang tahu versi tiap jawaban, tanpa skor. Semua sesi memakai model yang sama, dan belum ada pembanding tanpa skill. Hasil pada model lain bisa berbeda.
+
+## Uji lintas model dan instruksi
+
+Pemilik proyek mengumpulkan 144 jawaban dari enam chatbot untuk 12 permintaan yang sama, masing-masing sekali tanpa dan sekali dengan panduan v1.1.0. Beberapa jawaban menambah pengalaman pribadi atau janji yang tidak disebutkan, mempertahankan penutup klise, atau meleset dari target kata. Penilai tahu kondisi tiap jawaban. Versi model, pemuatan panduan, dan pemisahan sesi tidak dikonfirmasi untuk semua percobaan. Hasil ini dipakai untuk menyusun kasus baru. Draf sesudah v1.1.0 belum diuji ulang di enam chatbot itu.
+
+Kelompok `instruksi` menguji batas fakta, keputusan, gaya, kutipan, jumlah versi, dan panjang teks. Untuk empat kasus tanpa judul dengan kriteria “Tepat N kata.”, `score` menghitung seluruh jawaban dengan `str.split()`. Tanda baca yang menempel tidak menambah hitungan. Periksa isi dan format secara terpisah.
+
+Untuk menguji ulang, bandingkan tanpa panduan, v1.1.0, dan kandidat dalam sesi baru dengan konfigurasi yang sama. Catat apakah model menerima folder skill, TXT lengkap, atau aturan ringkas. Uji pemanggilan otomatis secara terpisah dari permintaan yang menyebut Ngindo. Jangan anggap balasan “Siap” membuktikan semua bagian terbaca.
+
+### Uji awal aturan inti v1.2.0 di OpenCode
+
+Setiap model menerima 16 tugas dalam satu panggilan terpisah per kondisi: tanpa panduan, `SKILL.md` v1.1.0, atau `SKILL.md` draf v1.2.0. Hanya isi file utama yang diberikan. Modul tambahan, pembacaan lampiran TXT, dan pemanggilan otomatis tidak diuji. Setiap panggilan meminta satu larik JSON berisi 16 jawaban.
+
+| Model | Tanpa panduan | v1.1.0 | Draf v1.2.0 |
+|---|---:|---:|---:|
+| GPT-6.2 Sol | 14/16 | 15/16 | 16/16 |
+| Claude Sonnet (`claude-agent/sonnet`) | 11/16 | 16/16 | 13/16 |
+| GPT-6 Luna | 8/16 | 10/16 | 13/16 |
+
+GPT-6.1 Terra menilai ketiga jawaban per soal dalam urutan acak tanpa label versi. Program memeriksa tambahan syarat tepat 12, 100, dan 300 kata dengan memisahkan teks pada spasi atau baris baru. Jawaban yang hilang dihitung gagal. Pada draf, Luna melewatkan candaan terakhir. Sonnet menulis 99 dan 286 kata serta mengganti titik dalam kutipan yang harus disalin persis dengan koma.
+
+Soal terdiri dari varian `a` kelompok `instruksi`, `instruksi-artikel-b`, `slop-kiasan-a`, serta empat tugas tambahan tentang penutup caption, izin mencoba, pindah profesi dan candaan tentang antrean. Setiap kondisi hanya dijalankan sekali. Hasil 42/48 pada draf dan 41/48 pada v1.1.0 belum cukup untuk menyimpulkan peningkatan. Hasil ini terpisah dari pengujian enam chatbot di atas.
+
+### Uji ulang draf v1.2.0
+
+Pada 12 soal pengembangan baru, tiga model tadi mencoba v1.1.0, draf awal, dan empat variasi aturan dalam dua putaran per kondisi. Revisi terpilih meminta model menjaga tanda baca kutipan, mencocokkan setiap tugas dengan jawaban, dan membagi target panjang per paragraf. Semua jawaban revisi itu lengkap, tetapi hanya 14 dari 18 target kata yang tepat, dibanding 16 dari 18 pada draf awal. Jadi pembagian target per paragraf belum tentu membantu.
+
+Setelah memilih revisi, kami memakai 12 soal lain. Setiap model menerima satu permintaan JSON berisi 12 tugas per putaran, dua putaran per versi, dengan `SKILL.md` saja.
+
+| Model | v1.1.0 | Draf awal | Revisi |
+|---|---:|---:|---:|
+| GPT-6.2 Sol | 18/24 | 24/24 | 24/24 |
+| Claude Sonnet | 22/24 | 23/24 | 24/24 |
+| GPT-6 Luna | 13/24 | 15/24 | 16/24 |
+| Total | 53/72 | 62/72 | 64/72 |
+
+GPT-6.1 Terra menilai jawaban tanpa label versi, dengan urutan acak per soal. Karena juri sempat menolak salinan yang identik, dua soal tentang kutipan dan teks chat dinilai dengan perbandingan karakter untuk semua versi. Pada kutipan, nama penutur juga wajib ada. Tiga tugas tanpa judul harus memenuhi target 80, 300, dan 15 kata sekaligus lolos penilaian isi. Luna masih menambahkan informasi tanpa dasar pada pengumuman kapal dan mengubah kapitalisasi chat. Pada revisi, kedua artikel 300 katanya berisi 281 dan 301 kata.
+
+Ini uji eksploratif. Dua putaran dapat menghasilkan keluaran yang sama. Selisih dua jawaban dari draf awal belum menunjukkan perbaikan yang konsisten. Hasil tidak mengukur mutu seluruh paket atau kinerja model di aplikasi lain.
+
+### Pemeriksaan fakta di GPT-6 Luna
+
+Pada uji lanjutan dengan target kata, Luna pernah menambahkan rencana pengumuman jadwal baru, lokasi kejadian, atau perasaan yang tidak diberikan. Setelah mencoba beberapa susunan aturan, kami memperjelas cara memperpanjang subjek, menjaga keterangan sebab, serta mengecek ulang klaim setelah mengatur panjang teks. Skor 64/72 di atas diperoleh sebelum perubahan ini.
+
+Pada draf terakhir, sepuluh permintaan berikut dikirim satu per satu dalam dua putaran terpisah. Setiap panggilan memakai `SKILL.md` dan satu permintaan. Dalam tinjauan manual terbuka atas 20 jawaban, tidak ditemukan klaim faktual tambahan. Keenam pengumuman dengan target kata mencapai panjang yang diminta. Ada perbedaan gaya, misalnya “gw” menjadi “gue”, dan satu jawaban menambahkan permainan kata tentang menjahit. Hasil ini tidak menjamin model akan selalu menjaga fakta.
+
+Saat semua soal dikirim sekaligus dalam satu permintaan JSON, Luna masih menambahkan frasa berulang seperti “gangguan mesin yang menghambat perjalanan” dan meleset dari target jumlah kata. GPT-6.2 Sol dan Claude Sonnet juga mencoba kelompok soal ini sekali. Pengujian terbatas pada model dan konfigurasi yang tersedia saat itu. Belum ada perbandingan buta pada draf terakhir.
+
+<details>
+<summary>Sepuluh permintaan untuk mengulang pemeriksaan</summary>
+
+1. Pengumuman tepat 14 kata tanpa judul: Acara donor darah di Balai Utara ditunda karena pemadaman listrik.
+2. Buat pengumuman tepat 15 kata tanpa judul. Bus tujuan Bandung batal berangkat hari Jumat karena gangguan mesin.
+3. Buat caption singkat: Aku baru dapat murid pertama untuk les piano.
+4. Bales Lina yang mau aku antar. Aku belum bisa memastikan.
+5. Aku bangga pagi ini berhasil lari lima kilometer. Bikin caption singkat.
+6. Tulis pengumuman tepat 16 kata. Latihan teater kelas delapan hari Jumat pindah dari lapangan ke gedung serbaguna.
+7. Bikin post singkat aku pindah dari penjahit jadi guru setelah kuliah empat tahun.
+8. Bales Bu Yuni kenapa laporan belum terkirim. Jaringan putus.
+9. Tulis pengumuman singkat: Bioskop ditutup karena renovasi.
+10. Bales Lila soal ajakan piknik, gw belum tahu bisa ikut tapi janji jawab hari Sabtu.
+
+</details>
 
 ## Uji eksploratif V2.1
 

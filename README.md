@@ -2,6 +2,10 @@
 
 Ngindo membantu kamu menulis dan menyunting teks bahasa Indonesia sesuai pembacanya. Kamu juga bisa menerjemahkan teks dari bahasa Inggris ke bahasa Indonesia dan sebaliknya.
 
+**Pakai chatbot biasa?** [Tempel panduan ringkas](chat/ngindo-ringkas.txt) atau [unggah TXT lengkap](chat/ngindo.txt). [Lihat caranya](#pakai-di-chatbot).
+
+**Pakai agent yang mendukung skill?** Jalankan dari folder proyek:
+
 ```sh
 npx skills add satyakwok/ngindo
 ```
@@ -17,6 +21,30 @@ Misalnya, kamu mau izin kerja besok karena ada urusan keluarga. Coba minta Ngind
 > Saya ingin mengajukan izin tidak masuk kerja besok karena ada urusan keluarga. Terima kasih.
 
 [Bandingkan jawaban dengan dan tanpa Ngindo](examples/perbandingan.md) · [Lihat 13 mode](#pilih-mode)
+
+## Anti-slop: buang kalimat yang terasa tempelan
+
+Ngindo v1.1.0 sudah bisa membantu menyunting tulisan yang terasa seperti buatan AI. Misalnya, coba minta: “Rapikan caption ini. Pertahankan gaya bahasaku.”
+
+**Sebelum:**
+
+> Kakek masih pakai radio yang sama sejak 1987. Suaranya udah kresek-kresek. Mungkin itulah cara waktu mengajarkan kita tentang kesetiaan.
+
+**Sesudah:**
+
+> Kakek masih pakai radio yang sama sejak 1987. Suaranya udah kresek-kresek.
+
+Di contoh ini, Ngindo membuang pesan moral di akhir. Detail suara radio dan kata “udah” tetap ada. Kalau penutupnya memang penting buat kamu, bilang saja bagian mana yang mau dipertahankan.
+
+Contoh ini dari [uji penyuntingan](docs/benchmark.md#uji-slop) pada satu model AI. Hasilnya bisa berbeda di model lain.
+
+## Pakai di chatbot
+
+1. Buka chat baru. Kalau aplikasi menerima lampiran teks, unggah [ngindo.txt](chat/ngindo.txt) yang memuat 13 mode dan rujukannya. Kalau tidak, salin [ngindo-ringkas.txt](chat/ngindo-ringkas.txt) ke chat. Versi ringkas hanya memuat aturan inti. Saat menempel, cukup salin sampai sebelum `===== LICENSE =====`.
+2. Kirim permintaan bersama panduannya. Misalnya: “Pakai Ngindo. Balas teman yang minta tukar jadwal. Aku belum memutuskan.”
+3. Kalau lampiran tidak terbaca, tempel versi ringkas. Untuk aplikasi dengan kolom instruksi khusus, kamu juga bisa menempelkan panduan di sana.
+
+Panduan berlaku selama masih tersedia dalam konteks percakapan. Chat baru bisa memerlukan panduan lagi. Kemampuan membaca file, batas panjang, dan kepatuhan pada instruksi bergantung pada aplikasi dan model.
 
 ## Cara pasang
 
@@ -99,9 +127,9 @@ Kamu bisa menggabungkan mode, misalnya `academic + kbbi` untuk menyunting abstra
 
 ## Status pengujian
 
-Uji lokal dengan `skills@1.13.1` membandingkan setiap file yang terpasang dengan sumbernya, termasuk lisensi. Folder pengujian tidak ikut terpasang. Kami belum menguji pemanggilan otomatis di setiap agent atau menjalankan `pasang.sh`. [Rujukan daerah](skills/ngindo/rujukan/daerah/index.md) masih perlu ditinjau penutur setempat.
+Uji lokal dengan `skills@1.13.1` memilih Codex, Claude Code, Cursor, Gemini CLI, dan OpenCode. Tes membandingkan setiap file di dua lokasi instalasi bersama dengan sumbernya, termasuk lisensi. Tes terpisah memeriksa `pasang.sh` dan kedua TXT. Pemanggilan otomatis dan hasil tulisan di setiap agent belum diuji. [Rujukan daerah](skills/ngindo/rujukan/daerah/index.md) masih perlu ditinjau penutur setempat.
 
-[Dataset pengujian](docs/benchmark.md) berisi 520 kasus: 240 kasus awal, 20 kasus lintas bidang, dan 260 kasus konteks percakapan. Kasus konteks sudah dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Hasil keduanya hampir sama, dan kriterianya belum ditinjau penilai lain. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
+[Dataset pengujian](docs/benchmark.md) berisi 560 kasus: 240 kasus awal, 20 kasus lintas bidang, dan 300 kasus konteks percakapan. Sebanyak 260 kasus konteks sudah dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Hasil keduanya hampir sama, dan kriterianya belum ditinjau penilai lain. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
 
 ## Ikut berkontribusi
 

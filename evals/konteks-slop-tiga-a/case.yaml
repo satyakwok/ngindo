@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-slop-tiga-a
+expected_outcome: |
+  Sebut peserta membawa naskah dan saling membaca. Buang tiga kata abstraknya.

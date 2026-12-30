@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-slop-buka-a
+expected_outcome: |
+  Langsung ke jam buka baru. Buang pertanyaan dan pembuka umum.

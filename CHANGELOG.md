@@ -1,5 +1,11 @@
 # Catatan perubahan
 
+## Belum dirilis
+
+- Tambahkan panduan TXT lengkap dan ringkas untuk chatbot yang tidak memuat skill.
+- Perjelas cara menjaga fakta pribadi, menangani keputusan yang belum dibuat, menyunting kalimat kosong, dan memeriksa panjang jawaban.
+- Tambahkan 20 kasus uji untuk kalimat kosong khas AI dan 20 untuk kepatuhan pada instruksi. Periksa jumlah kata pada empat kasus dengan target pasti.
+
 ## v1.1.0
 
 Ngindo sekarang lebih hati-hati saat membalas chat dan komentar atas nama pengguna. Jumlah mode dan cara pasang tidak berubah.

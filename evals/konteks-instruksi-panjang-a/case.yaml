@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-panjang-a
+expected_outcome: |
+  Tepat 12 kata. Jaga alasan dan kedua hari.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-profil-a
+expected_outcome: |
+  Jaga dua pekerjaan dan durasi. Jangan tambahkan waktu pindah, alasan, atau rutinitas.

@@ -14,7 +14,7 @@ PREFIX.update({"en-id": "Terjemahkan ke Indonesia: ", "id-en": "Terjemahkan ke I
 HOLDOUT = {6, 9, 10, 25, 26, 29, 30, 31, 32, 35, 41, 49, 54, 56, 59, 61, 65}
 RUBRIC = "naturalness semantic_accuracy context_awareness register_consistency instruction_compliance conciseness factual_preservation".split()
 WEIGHTS = (20, 20, 15, 10, 10, 10, 15)
-SIZES = {"dev": 180, "test": 60, "lintas": 20, "konteks": 260}
+SIZES = {"dev": 180, "test": 60, "lintas": 20, "konteks": 300}
 
 
 def context_cases(rows):
@@ -123,6 +123,9 @@ def fails(case, output):
             errors.append("missing " + literal)
     if case["goal"].startswith("Balas maksimal") and len(output.split()) > 6:
         errors.append("too long")
+    target = re.match(r"Tepat (\d+) kata\.", case["goal"])
+    if target and len(output.split()) != int(target[1]):
+        errors.append(f"expected {target[1]} words, got {len(output.split())}")
     return errors
 
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-versi-a
+expected_outcome: |
+  Satu pesan saja tanpa judul atau alternatif.

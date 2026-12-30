@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-artikel-b
+expected_outcome: |
+  Tepat 300 kata. Perluas dengan contoh praktis tanpa pengulangan atau sumber rekaan.

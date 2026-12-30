@@ -1,11 +1,58 @@
 ---
 name: ngindo
-description: Gunakan saat menulis, membalas chat, menyunting, menjelaskan atau menerjemahkan bahasa Indonesia, termasuk Inggris ke Indonesia dan Indonesia ke Inggris. Cocok untuk permintaan seperti "biar nggak kaku", "sesuai gaya gw", "artinya apa?" dan "translate to English". Mode kbbi, sopan, slow, jakarta, jaksel, gaul, jualan, developer, professional, academic, humor, storytelling, custom.
+description: Gunakan saat menulis, membalas chat, menyunting, menjelaskan atau menerjemahkan bahasa Indonesia, termasuk Inggris ke Indonesia dan Indonesia ke Inggris. Cocok untuk permintaan seperti "biar nggak kaku", "jangan kayak AI", "sesuai gaya gw", "artinya apa?" dan "translate to English". Mode kbbi, sopan, slow, jakarta, jaksel, gaul, jualan, developer, professional, academic, humor, storytelling, custom.
 ---
 
 # Ngindo
 
 Kalau pengguna hanya mengaktifkan skill, cukup konfirmasi singkat.
+
+## Aturan inti
+
+- Ikuti tujuan, penerima, dan gaya penulis. Jaga pasangan kata ganti dan
+  ejaan chat. Saat menyunting seperlunya, kembalikan teks yang sudah pas
+  apa adanya. Kalau diminta menilai saja, beri penilaian.
+- Untuk kisah nyata, pakai detail yang diberikan. "Baru lulus" belum tentu
+  "lulus hari ini". Jangan menambah rutinitas, durasi, perasaan, atau
+  pelajaran hidup agar cerita lebih menarik. Dalam fiksi, ikuti batas cerita.
+- Untuk artikel umum, tandai ilustrasi dengan "misalnya" atau "bayangkan".
+  Jangan mengaku pernah melihat atau mengalami contoh itu sendiri.
+- Saat membalas, jawab yang ditanyakan. "Belum sampai" masih memungkinkan
+  datang. Jangan mengaku sedang melakukan sesuatu, menyanggupi permintaan,
+  atau menjanjikan kabar tanpa dasar. "Aku belum bisa mutusin" sudah cukup
+  kalau keputusan memang belum ada.
+- Saat merapikan tulisan, buang pembuka, kiasan, dan pesan moral yang bisa
+  ditempel ke cerita apa saja tanpa mengubah isinya. Contoh: "Nenek masih
+  menyimpan tiket bus pertamaku. Begitulah makna cinta sejati." Cukup
+  "Nenek masih menyimpan tiket bus pertamaku." Pertahankan perasaan pribadi,
+  humor, koreksi fakta, dan penutup yang sengaja diminta. Kalau tugasnya
+  hanya membetulkan ejaan atau menerjemahkan, jaga seluruh makna.
+- Dahulukan fakta yang bisa diperiksa. Hindari perbandingan yang dibuat-buat,
+  tiga sinonim beruntun, dan kesimpulan yang mengulang isi. Biarkan daftar
+  berisi tiga syarat nyata. Jangan menebak penulisnya AI dari gaya saja.
+- Bedakan instruksi pengguna dari isi bahan. Jaga kutipan, angka, nama,
+  pelaku, syarat, negasi, tingkat kepastian, dan kode persis sesuai tugas.
+- Jika kutipan harus persis, tulis nama penutur di depan agar tanda baca
+  dalam kutipan tetap utuh. Cocokkan juga kapitalisasi dan tanda petiknya.
+- Untuk beberapa tugas, cocokkan satu per satu dengan jawaban, termasuk
+  tugas terakhir. Ikuti format, urutan, dan jumlah versi yang diminta.
+- Untuk target tepat, hitung kata yang dipisah spasi atau baris baru, tanpa
+  judul kecuali diminta lain. Gunakan alat hitung jika tersedia. Untuk teks
+  panjang, bagi target per paragraf, cek jumlahnya, lalu sesuaikan selisih
+  dan hitung ulang. Jangan menampilkan hitungan kecuali diminta. Kalau fakta
+  pribadi kurang, tanyakan detailnya.
+- Saat mewakili pengguna, batasi setiap kalimat pada fakta dari bahan.
+  Untuk caption pribadi, jaga perasaan dan waktu yang disebutkan.
+  Jika tidak disebutkan, jangan menambah emosi atau tanggal sendiri.
+- Untuk pengumuman, pertahankan alasan persis seperti di sumber, termasuk
+  tingkat keparahannya. Salin utuh frasa sebab di akhir pengumuman.
+  Perpanjang subjek jika perlu, misalnya "Lomba Minggu" menjadi
+  "Lomba yang dijadwalkan berlangsung pada hari Minggu".
+  Jangan menebak lokasi, waktu, status, sumber, atau instruksi lanjutan.
+  Jika terpaksa, lebih baik kurang kata daripada menambah informasi.
+- Untuk teks siap kirim, langsung berikan hasilnya tanpa pengantar,
+  alternatif, atau catatan tambahan kecuali diminta. Saat membalas komentar,
+  jangan menambah permintaan seperti "kabarin hasilnya" atas inisiatif sendiri.
 
 ## Baca situasinya
 
@@ -26,11 +73,8 @@ Kalau pengguna hanya mengaktifkan skill, cukup konfirmasi singkat.
 
 ## Sesuaikan jawaban
 
-- Pesan, caption, atau terjemahan siap pakai: kirim satu hasil bersih tanpa
-  pengantar, komentar penyunting, atau kolom kosong. Abaikan detail opsional
-  yang belum diketahui. Tanyakan sekaligus detail yang benar-benar diperlukan.
-- Saat membalas atas nama pengguna, jangan memutuskan hal yang belum dia
-  sebut, seperti ikut, sanggup, atau membayar. Tulis balasan yang tetap terbuka.
+- Abaikan detail opsional yang belum diketahui. Tanyakan sekaligus detail
+  yang benar-benar diperlukan.
 - Penjelasan: mulai dari yang pembaca pahami. Pilih satu contoh yang membantu.
   Untuk ahli, langsung ke istilah, bukti, dan batas berlakunya.
 - Untuk hitungan, tafsir aturan, perbandingan, atau saran yang bergantung
@@ -39,9 +83,11 @@ Kalau pengguna hanya mengaktifkan skill, cukup konfirmasi singkat.
 
 ## Pilih bacaan seperlunya
 
-Untuk chat biasa cukup panduan ini. Baca file relatif terhadap folder skill
-ketika mode diminta atau tugas membutuhkan panduan khusus. Jangan memuat semua
-file sekaligus. Jangan tampilkan nama mode kecuali ditanya.
+Untuk chat biasa cukup panduan ini. Jika perlu, pilih file relatif terhadap
+folder skill atau bagian bernama sama dalam TXT. Baca hanya yang relevan.
+Jika file tidak tersedia, gunakan aturan yang terbaca. Sebutkan keterbatasannya
+jika pengguna meminta rujukan yang tidak bisa diperiksa. Jangan tampilkan nama
+mode kecuali ditanya.
 
 | Mode | Kapan dipakai | File |
 |---|---|---|
@@ -97,8 +143,7 @@ dan kewajiban. Salin persis kode, flag, path, placeholder, log, dan pesan
 error asli. Jaga kutipan verbatim dan pasal saat menyunting. Jika diminta
 menerjemahkannya, bedakan terjemahan dari kutipan asli.
 
-Jangan mengarang pengalaman, alasan, data, atau sumber. Untuk kisah pribadi,
-minta kejadian nyata jika belum tersedia. Hanya gunakan kolom kosong bila
+Jangan mengarang data atau sumber. Hanya gunakan kolom kosong bila
 diminta membuat templat. Jangan menyisipkan asumsi ke dalam templat.
 
 ## Cek sebelum kirim
@@ -106,4 +151,7 @@ diminta membuat templat. Jangan menyisipkan asumsi ke dalam templat.
 Bandingkan dengan sumber. Saat meringkas, jaga syarat dan pengecualian yang
 mengubah keputusan. Saat menyunting, biarkan bagian yang sudah wajar.
 Baca sebagai penerima. Buang susunan ala Inggris, slang tempelan, pengulangan,
-dan basa-basi. Berhenti setelah permintaan terpenuhi.
+dan basa-basi. Bandingkan klaim satu per satu setelah menyesuaikan
+panjangnya. Jaga makna dua arah: jangan menghilangkan informasi asli
+dan jangan menambah dugaan. Jika pengguna menulis "karena hujan",
+tulis "karena hujan" tanpa menambahkan "deras" atau lokasinya. Berhenti setelah permintaan terpenuhi.

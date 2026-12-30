@@ -8,7 +8,7 @@ from benchmark import RUBRIC, cases, context_cases, fails, score
 class BenchmarkTest(unittest.TestCase):
     def test_dataset_partitions(self):
         data = cases()
-        self.assertEqual(len(data), 520)
+        self.assertEqual(len(data), 560)
         self.assertEqual({k for k,v in data.items() if v["split"] == "lintas"},
                          {k for k in data if k.startswith("lintas-")})
         self.assertEqual(sum(v["split"] == "test" for v in data.values()), 60)
@@ -18,7 +18,7 @@ class BenchmarkTest(unittest.TestCase):
 
     def test_context_pairs(self):
         data = cases()
-        groups = "x fb th layar nada ubah dialog arti bahasa ulas balas kata ramai".split()
+        groups = "x fb th layar nada ubah dialog arti bahasa ulas balas kata ramai slop instruksi".split()
         for group in groups:
             keys = [k for k in data if k.startswith(f"konteks-{group}-") and k.endswith("-a")]
             self.assertEqual(len(keys), 10, group)
@@ -43,6 +43,14 @@ class BenchmarkTest(unittest.TestCase):
         self.assertFalse(fails(c, "Sip bro"))
         self.assertTrue(fails(c, ""))
         self.assertTrue(fails(c, "Sip bro. Ada lagi yang bisa gw bantu?"))
+
+    def test_exact_lengths(self):
+        data = cases()
+        for key, count in (("panjang-a", 12), ("panjang-b", 20), ("artikel-a", 100), ("artikel-b", 300)):
+            case = data["konteks-instruksi-" + key]
+            self.assertIn(f"tepat {count} kata", case["prompt"])
+            for n in (count - 1, count, count + 1):
+                self.assertEqual(bool(fails(case, "kata\n" * n)), n != count)
 
     def test_all_literals(self):
         for case in cases().values():

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-panjang-b
+expected_outcome: |
+  Tepat 20 kata. Jangan tambah jam atau biaya.

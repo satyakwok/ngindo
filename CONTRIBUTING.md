@@ -13,9 +13,12 @@ Jangan mengubah contoh uji akhir untuk memperbaiki skor. Perubahan dataset memer
 ## Cek perubahan
 
 ```sh
+python3 scripts/portable.py
 python3 scripts/benchmark.py check
 python3 -m unittest discover -s scripts -v
 sh -n pasang.sh
 ```
+
+Setelah mengubah panduan di `skills/ngindo`, sertakan hasil `scripts/portable.py` di `chat/`. Jangan menyunting kedua TXT secara manual.
 
 Untuk menguji pemasangan lokal lewat `npx`, jalankan `NGINDO_NPX=1 python3 scripts/test_package.py` dengan Node.js 22.20+ dan akses ke npm. Tes memakai folder sementara dan membandingkan setiap file hasil instalasi dengan sumber. Tes ini tidak menjalankan `pasang.sh`.

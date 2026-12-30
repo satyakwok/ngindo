@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-slop-bukan-b
+expected_outcome: |
+  Pertahankan pembetulannya: data masih ada, yang hilang kunci enkripsi.

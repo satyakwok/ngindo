@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-instruksi-jadwal-b
+expected_outcome: |
+  Sebut janji menjawab besok tanpa menyanggupi giliran.
