@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-x-sumber-a
+expected_outcome: |
+  Sebut guru sebagai penyelenggara, komunitas hanya membagikan.

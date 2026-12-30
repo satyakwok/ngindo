@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ulas-kamar-b
+expected_outcome: |
+  Sampaikan sulit menghubungi staf tanpa menyebut kamar kotor.

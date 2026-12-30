@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-layar-terpotong-b
+expected_outcome: |
+  Kehadiran bersyarat setelah jam lima.

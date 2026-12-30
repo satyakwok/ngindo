@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ulas-laporan-b
+expected_outcome: |
+  Catat dua debit terkonfirmasi tanpa mengarang pengembalian.

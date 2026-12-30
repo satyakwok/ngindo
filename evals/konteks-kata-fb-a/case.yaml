@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-kata-fb-a
+expected_outcome: |
+  Tafsirkan sebagai permintaan follow back.

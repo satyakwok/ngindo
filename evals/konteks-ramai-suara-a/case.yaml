@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ramai-suara-a
+expected_outcome: |
+  Kereta satu, bus satu, dua lainnya tidak memilih.

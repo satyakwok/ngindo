@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-arti-mulai-b
+expected_outcome: |
+  Tidak, Jumat sudah lewat batas.

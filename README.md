@@ -101,7 +101,7 @@ Kamu bisa menggabungkan mode, misalnya `academic + kbbi` untuk menyunting abstra
 
 Uji lokal dengan `skills@1.13.1` membandingkan setiap file yang terpasang dengan sumbernya, termasuk lisensi. Folder pengujian tidak ikut terpasang. Kami belum menguji pemanggilan otomatis di setiap agent atau menjalankan `pasang.sh`. [Rujukan daerah](skills/ngindo/rujukan/daerah/index.md) masih perlu ditinjau penutur setempat.
 
-[Dataset pengujian](docs/benchmark.md) berisi 240 kasus awal dan 20 kasus tambahan lintas bidang. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
+[Dataset pengujian](docs/benchmark.md) berisi 520 kasus: 240 kasus awal, 20 kasus lintas bidang, dan 260 kasus konteks percakapan. Kasus konteks sudah dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Hasil keduanya hampir sama, dan kriterianya belum ditinjau penilai lain. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
 
 ## Ikut berkontribusi
 

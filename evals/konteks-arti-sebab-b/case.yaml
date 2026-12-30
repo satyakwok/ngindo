@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-arti-sebab-b
+expected_outcome: |
+  Pertahankan kesimpulan sebab dan atribusinya ke evaluasi.

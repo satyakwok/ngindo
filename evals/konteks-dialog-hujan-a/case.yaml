@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-hujan-a
+expected_outcome: |
+  Sarankan pagi sesuai prakiraan tanpa menjamin cuaca.

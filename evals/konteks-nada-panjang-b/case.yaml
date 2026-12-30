@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-nada-panjang-b
+expected_outcome: |
+  Konfirmasi 80 halaman tanpa lelucon.

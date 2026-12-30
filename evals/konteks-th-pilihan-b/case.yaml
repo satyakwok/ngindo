@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-th-pilihan-b
+expected_outcome: |
+  Minta pilihan yang dibandingkan, jangan mengarang isi foto.

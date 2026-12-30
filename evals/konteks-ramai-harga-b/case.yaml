@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ramai-harga-b
+expected_outcome: |
+  Sudah, harganya seratus ribu.

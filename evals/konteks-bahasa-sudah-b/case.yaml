@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-bahasa-sudah-b
+expected_outcome: |
+  Tanyakan apakah uang sudah diterima, bukan apakah teman sudah membayar.

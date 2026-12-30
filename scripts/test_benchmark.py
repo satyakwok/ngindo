@@ -2,19 +2,41 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from benchmark import RUBRIC, cases, fails, score
+from benchmark import RUBRIC, cases, context_cases, fails, score
 
 
 class BenchmarkTest(unittest.TestCase):
     def test_dataset_partitions(self):
         data = cases()
-        self.assertEqual(len(data), 260)
+        self.assertEqual(len(data), 520)
         self.assertEqual({k for k,v in data.items() if v["split"] == "lintas"},
                          {k for k in data if k.startswith("lintas-")})
         self.assertEqual(sum(v["split"] == "test" for v in data.values()), 60)
         self.assertEqual(sum(v["split"] == "dev" for v in data.values()), 180)
         for case in data.values():
             self.assertTrue(case["goal"].strip() and case["prompt"].strip())
+
+    def test_context_pairs(self):
+        data = cases()
+        groups = "x fb th layar nada ubah dialog arti bahasa ulas balas kata ramai".split()
+        for group in groups:
+            keys = [k for k in data if k.startswith(f"konteks-{group}-") and k.endswith("-a")]
+            self.assertEqual(len(keys), 10, group)
+            for key in keys:
+                a, b = data[key], data[key[:-1] + "b"]
+                self.assertEqual((a["split"], b["split"]), ("konteks", "konteks"))
+                for field in ("prompt", "goal"):
+                    self.assertNotEqual(a[field].strip(), b[field].strip())
+                for case in (a, b):
+                    self.assertNotIn("{}", case["prompt"])
+                    self.assertEqual(case["prompt"].count("`") % 2, 0)
+
+    def test_invalid_context(self):
+        valid = "x-uji|Balas {}|a|satu|b|dua"
+        for bad in [valid, valid.replace("{}", ""), valid.replace("|b|", "|a|"),
+                    valid.replace("dua", "satu"), valid[:-3], "x-uji|{}"]:
+            with self.assertRaisesRegex(ValueError, "konteks.txt:2"):
+                list(context_cases([valid, bad]))
 
     def test_limits(self):
         c = cases()["ng-002-chat"]

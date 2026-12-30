@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ulas-laporan-a
+expected_outcome: |
+  Laporkan dua notifikasi dan dugaan tagihan ganda yang belum pasti.

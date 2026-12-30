@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ramai-gambar-a
+expected_outcome: |
+  Pengeluaran terbanyak Joko untuk kopi.

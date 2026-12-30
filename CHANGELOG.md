@@ -1,5 +1,15 @@
 # Catatan perubahan
 
+## Belum dirilis
+
+- Tambahkan 260 kasus uji konteks dalam 130 pasang. Tiap pasang memakai kerangka permintaan yang sama dengan konteks berbeda. ID dan isi 260 kasus sebelumnya tetap sama.
+- Perjelas cara membalas di mode gaul: "wkwk" bukan pembuka otomatis, keluhan diakui tanpa tertawa, dan balasan berhenti tanpa ajakan atau info yang tidak ditanya.
+- Saat membalas atas nama pengguna, jangan menyanggupi ajakan, permintaan, atau pembayaran yang belum dia putuskan.
+- Tambahkan panduan membalas chat pribadi: beri perhatian seperlunya, akui kesalahan, dan jangan menambah kejadian atau janji ganti rugi.
+- Untuk aturan yang tanggal mulainya tidak disebut, jelaskan cara menghitungnya tanpa memperkirakan hasil.
+- Tambahkan variasi contoh humor dan hindari rumus lelucon yang berulang.
+- Jaga sudut bicara dalam terjemahan, supaya cerita tentang niat tidak berubah menjadi pesan langsung.
+
 ## v1.0.0
 
 Rilis publik pertama Ngindo mencakup 13 mode penulisan, penyesuaian gaya berdasarkan contoh, serta terjemahan Indonesia dan Inggris dua arah. Paket `ngindo.skill` dan `ngindo.zip` berisi panduan dan lisensi MIT.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-makan-b
+expected_outcome: |
+  Empat orang jam 5.

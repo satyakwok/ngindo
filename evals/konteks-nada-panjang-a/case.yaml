@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-nada-panjang-a
+expected_outcome: |
+  Soroti panjang ringkasan secara langsung, tanpa skenario tambahan.

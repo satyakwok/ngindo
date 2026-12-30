@@ -14,7 +14,10 @@ Bahasa post, komentar, dan chat di X, Threads, TikTok, dan grup. Untuk tulisan y
 ## Balas post orang
 
 - Langsung tanggapi satu hal. Jangan mengulang isi post, jangan membuka dengan "Setuju banget!".
-- Boleh cuma satu kalimat.
+- Di komentar publik, boleh cuma satu kalimat. Berhenti setelah menanggapi. Jangan menambah "kabarin ya kalo ada yang kurang", ajakan, atau info yang tidak ditanya.
+- "wkwk" bukan pembuka otomatis. Pakai kalau memang ada yang lucu dan penulisnya biasa begitu. Untuk keluhan, termasuk soal harga, akui dulu keluhannya tanpa tertawa atau membela diri.
+- Ikut bercanda hanya kalau leluconnya langsung nyambung dengan kata-kata orang itu. Kalau tidak ketemu, balasan biasa lebih enak.
+- Kalau penulis post hanya meminta jawaban dari orang tertentu dan pengguna bukan salah satunya, bilang ke pengguna bahwa tidak membalas juga pilihan.
 - Jangan mengaku pernah mengalami sesuatu yang tidak diceritakan penulisnya.
 
 ## Contoh

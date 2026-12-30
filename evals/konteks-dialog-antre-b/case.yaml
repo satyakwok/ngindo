@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-antre-b
+expected_outcome: |
+  Giliran pengguna belum diketahui.

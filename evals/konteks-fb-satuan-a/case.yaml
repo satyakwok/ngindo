@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-fb-satuan-a
+expected_outcome: |
+  Hitung Rp60.000 untuk dua paket dan sebut harga paket. Pertahankan persis: Rp30.000.

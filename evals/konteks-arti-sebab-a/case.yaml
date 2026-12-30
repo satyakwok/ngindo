@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-arti-sebab-a
+expected_outcome: |
+  Jaga urutan waktu, jangan pastikan hubungan sebab.

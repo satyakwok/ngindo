@@ -14,7 +14,25 @@ PREFIX.update({"en-id": "Terjemahkan ke Indonesia: ", "id-en": "Terjemahkan ke I
 HOLDOUT = {6, 9, 10, 25, 26, 29, 30, 31, 32, 35, 41, 49, 54, 56, 59, 61, 65}
 RUBRIC = "naturalness semantic_accuracy context_awareness register_consistency instruction_compliance conciseness factual_preservation".split()
 WEIGHTS = (20, 20, 15, 10, 10, 10, 15)
-SIZES = {"dev": 180, "test": 60, "lintas": 20}
+SIZES = {"dev": 180, "test": 60, "lintas": 20, "konteks": 260}
+
+
+def context_cases(rows):
+    seen = set()
+    for number, row in enumerate(rows, 1):
+        if not row.strip() or row.startswith("#"):
+            continue
+        fields = row.split("|")
+        error = f"konteks.txt:{number}"
+        check(len(fields) == 6 and all(s.strip() for s in fields), error)
+        key, template, a, goal_a, b, goal_b = fields
+        check(re.fullmatch(r"[a-z]+-[a-z]+", key) and key not in seen, error)
+        check(template.count("{}") == 1 and a != b and goal_a != goal_b, error)
+        seen.add(key)
+        for variant, context, goal in (("a", a, goal_a), ("b", b, goal_b)):
+            prompt = template.replace("{}", context)
+            yield dict(id=f"konteks-{key}-{variant}", prompt=prompt, goal=goal,
+                       literals=re.findall(r"`([^`]+)`", prompt), split="konteks")
 
 
 def cases():
@@ -36,6 +54,8 @@ def cases():
         check(name not in data and re.fullmatch(r"lintas-[a-z-]+", name), name)
         data[name] = dict(id=name, prompt=prompt, goal=goal,
                           literals=re.findall(r"`([^`]+)`", prompt), split="lintas")
+    for case in context_cases((ROOT / "scripts/konteks.txt").read_text().splitlines()):
+        data[case["id"]] = case
     return data
 
 

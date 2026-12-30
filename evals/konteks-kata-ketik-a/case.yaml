@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-kata-ketik-a
+expected_outcome: |
+  Perbaiki hujanh menjadi hujan tanpa mengubah pesan.

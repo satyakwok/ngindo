@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ubah-contoh-a
+expected_outcome: |
+  Konfirmasi rapat Jumat, jangan bawa detail buku atau besok.

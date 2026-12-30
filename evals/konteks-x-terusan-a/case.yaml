@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-x-terusan-a
+expected_outcome: |
+  Boleh menyapa sebagai salah satu penulis, jangan mengaku sudah membaca metode.

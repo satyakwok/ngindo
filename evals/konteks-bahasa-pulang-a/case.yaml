@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-bahasa-pulang-a
+expected_outcome: |
+  Terangkan pulang ke kampung halaman dalam bahasa Inggris tanpa menambah hari raya.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-bahasa-awak-b
+expected_outcome: |
+  Gunakan Anda sebagai subjek, jangan abaikan penjelasan penutur.

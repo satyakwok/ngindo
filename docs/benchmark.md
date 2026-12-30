@@ -1,10 +1,36 @@
 # Evaluasi Ngindo V2
 
-Dataset V2.1 memuat 260 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
+Dataset memuat 520 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
 
 Kelompok `lintas` menambah 20 kasus pengembangan di `scripts/lintas.txt`. Setiap baris berisi ID tetap, kriteria, dan prompt. Gunakan kelompok ini untuk meninjau ketepatan isi dan perilaku lintas bidang. Misalnya, bandingkan tanggapan saat pengguna hanya menyindir gangguan layanan dengan tanggapan saat pengguna secara eksplisit meminta bantuan. Jangan gabungkan hasilnya dengan skor uji akhir `test`.
 
 Pada V2.3, kriteria `lintas-daerah` diperjelas agar jawaban menyebut arti “saya” dalam Melayu Riau. Prompt tetap sama. Hasil V2.1 di bawah memakai kriteria lama.
+
+## Kasus konteks
+
+Kelompok `konteks` berisi 130 pasang (260 kasus pengembangan) di `scripts/konteks.txt`. Tiap pasang memakai kerangka yang sama, tetapi satu bagian konteksnya berubah sehingga jawaban yang tepat ikut berubah. Periksa kedua jawaban dalam satu pasang. Jawaban yang sama untuk keduanya biasanya berarti konteksnya terlewat.
+
+Ada 13 kelompok berisi 10 pasang: X (`x`), Facebook (`fb`), Threads (`th`), tata letak layar (`layar`), nada (`nada`), koreksi dan preferensi (`ubah`), dialog praktis (`dialog`), makna dan negasi (`arti`), bahasa dan terjemahan (`bahasa`), ulasan dan layanan (`ulas`), membalas atas nama pengguna (`balas`), kata kecil dan slang (`kata`), serta kolom komentar yang ramai (`ramai`).
+
+Semua kasus ditulis baru dengan nama dan detail buatan. Nama platform menunjukkan situasi yang ditiru, bukan asal kutipan. Pola umumnya terinspirasi dari pencarian postingan publik dan deskripsi dataset berikut. Tidak ada isi dataset yang disalin.
+
+- [IdSarcasm](https://github.com/w11wo/id_sarcasm): sindiran berbahasa Indonesia.
+- [Dataset sarkasme ETS](https://github.com/EducationalTestingService/sarcasm): balasan beserta percakapan sebelumnya, dalam bahasa Inggris.
+- [IndoNLI](https://github.com/ir-nlp-csui/indonli): kesimpulan yang bisa atau tidak bisa ditarik dari teks.
+- [IndoToD](https://github.com/dehanalkautsar/IndoToD): dialog dengan tujuan praktis.
+
+Kasus `layar` memakai deskripsi teks, bukan gambar. Kemampuan membaca tangkapan layar belum diuji. Kriterianya belum ditinjau penilai lain.
+
+Kelompok ini dijalankan sekali pada v1.0.0 dan sekali pada draf revisinya. Sebanyak 255 dan 256 dari 260 jawaban dinilai sesuai. Penilainya model yang juga menulis kriterianya, dan belum ada pembanding tanpa skill. Selisih satu jawaban tidak menunjukkan peningkatan. Kasus ini lebih cocok untuk mencari penurunan daripada membandingkan mutu versi. Setelah uji, pertanyaan pasangan `kata-montong` diperjelas karena rancu, dan versi barunya belum diuji ulang.
+
+Pada 24 permintaan terpisah yang dibuat mirip chat asli, dengan dua sesi per versi, jawaban yang memuat "wkwk" turun dari 12 menjadi 4 dari 48. Draf yang diuji di sini belum memuat perubahan humor terakhir. Permintaan tersebut tidak termasuk dataset.
+
+Dua uji buta berikutnya memakai soal dari sesi terpisah dan juri model yang tidak tahu versi tiap jawaban:
+
+- 120 permintaan umum dan medsos, dua sesi per versi. v1.0.0 lulus 235 dari 240, draf revisi 234 dari 240. Tidak ada bukti peningkatan.
+- 39 balasan chat dan candaan dengan draf berikutnya, dua sesi per versi. v1.0.0 lulus 65 dari 78, draf revisi 72 dari 78. Penurunan kesalahan terutama karena draf tidak menyanggupi hal yang belum diputuskan pengguna. Pilihan juri per soal belum cukup kuat untuk menyimpulkan revisi lebih disukai.
+
+Juri dan penjawab memakai model yang sama. Penilaian humornya juga pernah berbeda dari penutur asli. Setelah uji kedua, larangan menjanjikan uang ditambahkan dan hanya diuji pada 8 permintaan. Panduan chat pribadi lalu dipindahkan ke `rujukan/pragmatik.md`, dan susunan akhirnya dijalankan dua sesi pada 40 permintaan chat dan candaan yang sama. Tidak ada janji uang di 80 jawaban. Pemeriksaan ini tidak buta dan bukan perbandingan versi. Setelah itu ditambahkan satu aturan agar balasan tidak menambah detail kejadian. Aturan tersebut belum diuji.
 
 ## Uji eksploratif V2.1
 
@@ -24,11 +50,12 @@ python3 scripts/test_benchmark.py
 python3 scripts/benchmark.py check --old ../ngindo-workspace/skill-snapshot
 python3 scripts/benchmark.py export --split dev > ../prompts.jsonl
 python3 scripts/benchmark.py export --split lintas > ../lintas.jsonl
+python3 scripts/benchmark.py export --split konteks > ../konteks.jsonl
 ```
 
 `--old` opsional, menunjuk ke salinan versi pembanding. `check` memeriksa metadata dasar, referensi Markdown dalam backtick, keberadaan mode, jumlah, keunikan prompt, pembagian dataset dan kesamaan file dengan generator. Ini pemeriksaan struktur, bukan penilaian bahasa.
 
-Sumber: `scripts/kasus.txt`, satu keluarga per baris, dipisahkan `|`. Literal dalam backtick harus muncul lagi di hasil. `python3 scripts/benchmark.py build` membuat ulang file dalam `evals/`. Jangan mengedit hasil generator secara manual. Nomor baris menentukan pembagian, urutan prompt menentukan ID. Jangan menyisipkan baris tanpa memperbarui indeks `HOLDOUT`, validasi jumlah, dan versi dataset.
+Sumber: `scripts/kasus.txt`, satu keluarga per baris, dipisahkan `|`. Literal dalam backtick harus muncul lagi di hasil. `python3 scripts/benchmark.py build` membuat ulang file dalam `evals/`. Jangan mengedit hasil generator secara manual. Nomor baris menentukan pembagian, urutan prompt menentukan ID. Jangan menyisipkan baris tanpa memperbarui indeks `HOLDOUT`, validasi jumlah, dan versi dataset. Untuk `scripts/konteks.txt`, formatnya dijelaskan di baris pertama file.
 
 ## Uji keluaran
 

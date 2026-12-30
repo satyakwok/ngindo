@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-arti-syarat-b
+expected_outcome: |
+  Tiket memberi akses antre, belum berarti langsung masuk.

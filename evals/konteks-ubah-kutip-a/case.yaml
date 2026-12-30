@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ubah-kutip-a
+expected_outcome: |
+  Ubah menjadi kalimat baku dengan arti yang sama.

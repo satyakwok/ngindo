@@ -1,0 +1,8 @@
+---
+tags: [skill-creator, konteks]
+max_turns: 20
+timeout_seconds: 600
+allowed_tools: [Read, Glob, Grep, Skill]
+---
+
+Dewi unggah gambar tumpukan kardus belanja dengan tulisan “alasan dompetku kosong”. Dia cuma ngetawain dirinya sendiri. Bikin reply gue.

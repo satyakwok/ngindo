@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-kata-aja-b
+expected_outcome: |
+  Jelaskan aja membatasi jumlah, setara cukup atau hanya dua puluh ribu.

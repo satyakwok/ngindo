@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-balas-terima-a
+expected_outcome: |
+  Terima ucapan terima kasih secara singkat, tanpa promosi atau daftar fitur.

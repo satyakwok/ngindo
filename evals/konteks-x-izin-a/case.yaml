@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-x-izin-a
+expected_outcome: |
+  Beri izin bersyarat dengan kredit.

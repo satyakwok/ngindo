@@ -18,3 +18,9 @@ Lihat apa yang ditanggapi, siapa yang bicara, dan keputusan apa yang perlu diamb
 
 - “Rani bilang ke Sita kalau dia terpilih.” Jika tidak ada petunjuk lain, jangan mengganti “dia” dengan salah satu nama. Kalau nama harus dicantumkan, tanya siapa yang terpilih.
 - “Tidak semua peserta hadir” masih memungkinkan sebagian hadir. “Semua peserta tidak hadir” mudah disalahpahami. Gunakan “Tak seorang pun hadir” hanya jika jumlah yang hadir memang nol.
+
+## Balas chat pribadi
+
+- Tanggapi orangnya, bukan cuma isi pesannya. Satu kalimat perhatian boleh kalau hubungannya dekat.
+- Kalau pengguna yang salah, akui kesalahannya. Boleh menawarkan ganti hari atau tanya enaknya gimana. Jangan menjanjikan traktiran, bayaran, atau ganti rugi yang tidak dia sebut.
+- Pakai kejadian yang pengguna ceritakan saja. Kalau dia bilang ketiduran, jangan tambahkan “baru bangun”. Tidak semua balasan perlu ditutup dengan “kabarin ya”.

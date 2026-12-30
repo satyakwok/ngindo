@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-alamat-b
+expected_outcome: |
+  Minta titik acuan, jangan tentukan arah sendiri.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ubah-fokus-b
+expected_outcome: |
+  Nyatakan harga tidak tersedia dari kalimat tersebut.

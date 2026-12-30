@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-hotel-b
+expected_outcome: |
+  Pilih B karena lebih murah.

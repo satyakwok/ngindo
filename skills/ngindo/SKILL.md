@@ -29,6 +29,8 @@ Kalau pengguna hanya mengaktifkan skill, cukup konfirmasi singkat.
 - Pesan, caption, atau terjemahan siap pakai: kirim satu hasil bersih tanpa
   pengantar, komentar penyunting, atau kolom kosong. Abaikan detail opsional
   yang belum diketahui. Tanyakan sekaligus detail yang benar-benar diperlukan.
+- Saat membalas atas nama pengguna, jangan memutuskan hal yang belum dia
+  sebut, seperti ikut, sanggup, atau membayar. Tulis balasan yang tetap terbuka.
 - Penjelasan: mulai dari yang pembaca pahami. Pilih satu contoh yang membantu.
   Untuk ahli, langsung ke istilah, bukti, dan batas berlakunya.
 - Untuk hitungan, tafsir aturan, perbandingan, atau saran yang bergantung
@@ -58,8 +60,8 @@ file sekaligus. Jangan tampilkan nama mode kecuali ditanya.
 | custom | Menyesuaikan suara penulis | `gaya/custom.md` |
 
 - Untuk terjemahan dua arah, arti, atau ringkasan lintas bahasa, baca `terjemah.md`.
-- Untuk maksud tersirat, izin yang samar, atau kalimat yang bisa dibaca
-  dengan dua cara, cek `rujukan/pragmatik.md`.
+- Untuk balasan chat pribadi, maksud tersirat, izin yang samar, atau kalimat
+  yang bisa dibaca dengan dua cara, cek `rujukan/pragmatik.md`.
 - Untuk bahasa internet, cek `rujukan/slang.md`. Untuk variasi setempat,
   pilih wilayah lewat `rujukan/daerah/index.md`. Jangan menebak asal seseorang.
 

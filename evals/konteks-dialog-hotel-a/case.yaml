@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-hotel-a
+expected_outcome: |
+  Pilih A karena dekat stasiun.

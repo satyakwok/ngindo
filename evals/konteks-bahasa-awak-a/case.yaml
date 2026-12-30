@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-bahasa-awak-a
+expected_outcome: |
+  Gunakan saya sebagai subjek sesuai keterangan penutur.

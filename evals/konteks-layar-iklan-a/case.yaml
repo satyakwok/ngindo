@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-layar-iklan-a
+expected_outcome: |
+  Sebut gratis, abaikan promo kirim.

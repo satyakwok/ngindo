@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-tiket-b
+expected_outcome: |
+  Total sama dengan tarif yang disebut, jangan digandakan. Pertahankan persis: Rp120.000.

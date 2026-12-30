@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-bahasa-tinggal-b
+expected_outcome: |
+  Hanya perlu menunggu, tidak terkait tempat tinggal.

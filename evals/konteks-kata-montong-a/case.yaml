@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-kata-montong-a
+expected_outcome: |
+  Montong, nama jenis durian. Jangan ubah jadi montok.

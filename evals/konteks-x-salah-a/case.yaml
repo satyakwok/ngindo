@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-x-salah-a
+expected_outcome: |
+  Tanggapi keberhasilan menemukan judul.

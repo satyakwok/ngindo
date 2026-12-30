@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-layar-akun-b
+expected_outcome: |
+  Tanya ke alamat mana Tia mengirim tanpa mengaku sebagai pengirim.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-dialog-hari-b
+expected_outcome: |
+  Rabu baru usulan, Jumat masih jadwal resmi.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-th-cerita-b
+expected_outcome: |
+  Berikan kalimat siap ucap yang meminta jeda.

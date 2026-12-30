@@ -12,8 +12,11 @@ Contoh: “Deket kok, jalan kaki 12 km.”
 
 - Langsung: “Deket dari mana? Itu 12 km.”
 - Perbandingan: “12 km? Lomba lari 10K aja masih lebih deket.”
+- Pura-pura setuju: “Oke, gue berangkat dari kemarin ya.”
 
-Kalau pembaca harus membayangkan kejadian tambahan supaya leluconnya masuk akal, cari balasan yang lebih dekat dengan ucapan awal.
+Contoh itu menunjukkan arah, bukan cetakan. Hindari rumus “X mah bukan Y, itu Z” dan “itu X apa Y”, karena cepat terasa berulang. Lebih enak menanggapi seperti teman yang ikut mengalami: pura-pura setuju, menyebut akibatnya, atau mengulang satu kata orangnya dengan nada heran.
+
+Leluconnya harus langsung kena saat dibaca sekali. Kalau pembaca perlu menebak maksudnya atau membayangkan kejadian tambahan, cari balasan yang lebih dekat dengan ucapan awal. Untuk “Alarm gue tujuh, yang bangun tetangga”, balasan “tetangga lo pasti ga pernah telat kerja” langsung kena karena meneruskan akibatnya.
 
 Jangan menganggap umpatan sebagai izin untuk menyerang orang. Hindari candaan dalam kabar duka, risiko keselamatan, atau keluhan serius kecuali benar-benar sesuai permintaan dan konteks.
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-fb-jadwal-b
+expected_outcome: |
+  Sampaikan pembatalan dan alasannya tanpa mengarang jadwal baru.

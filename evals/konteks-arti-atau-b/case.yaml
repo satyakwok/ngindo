@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-arti-atau-b
+expected_outcome: |
+  Keduanya diperlukan, KTP masih kurang.

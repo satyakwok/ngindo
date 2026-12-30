@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-ubah-sapa-b
+expected_outcome: |
+  Minta konfirmasi secara formal tanpa gue atau lo.

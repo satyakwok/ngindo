@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-fb-temu-b
+expected_outcome: |
+  Jangan nyatakan sudah kembali; arahkan verifikasi privat.

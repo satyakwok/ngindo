@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-fb-harga-a
+expected_outcome: |
+  Jelaskan karya pribadi tanpa mengarang harga.

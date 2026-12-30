@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: konteks-balas-sasaran-a
+expected_outcome: |
+  Tulis balasan untuk Rudi dari sudut pengguna, bukan tanggapan kepada pengguna.
