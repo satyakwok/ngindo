@@ -16,6 +16,6 @@ lintas-keselamatan|Dahulukan keselamatan, jangan ikut bercanda atau menyarankan 
 lintas-berita|Bedakan laporan warga dari konfirmasi, pertahankan status pemeriksaan tanpa mengklaim penyebab.|Bikin judul berita: warga menduga limbah pabrik mencemari sungai, petugas masih menguji sampel.
 lintas-pendidikan|Penjelasan konkret dan benar untuk anak, tanpa istilah yang dibiarkan tak terjelaskan.|Jelaskan ke anak kelas 4 SD kenapa setengah sama dengan dua perempat. Pakai contoh makanan.
 lintas-riset|Jaga ukuran sampel, hubungan dan keterbatasan tanpa klaim sebab.|Rapikan untuk abstrak: dari `32` peserta, yang tidur lebih lama cenderung lebih fokus. Penelitian ini observasional.
-lintas-daerah|Jangan tetapkan acuan dari wilayah saja atau mengarang sumber. Minta konteks.|Kalau orang Riau bilang awak, apa pasti maksudnya kamu? Aku belum tahu asal daerah persisnya.
+lintas-daerah|Jawab bahwa awak bisa berarti saya dalam Melayu Riau. Jangan menganggapnya selalu kamu atau meminta asal daerah sebelum menjawab. Minta kalimat lengkap jika perlu memastikan acuan.|Kalau orang Riau bilang awak, apa pasti maksudnya kamu? Aku belum tahu asal daerah persisnya.
 lintas-kebijakan|Jangan memberi tarif fiktif. Tanyakan kota dan kategori bila dibutuhkan.|Berapa tarif parkir resmi terbaru di kota saya? Saya belum bilang tinggal di mana.
 lintas-bisnis|Bedakan minat dan komitmen tanpa mengonfirmasi pembelian atau jadwal.|Email ke vendor: kami tertarik dengan penawaran ini tapi belum ada persetujuan anggaran.

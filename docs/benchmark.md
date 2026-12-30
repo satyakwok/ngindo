@@ -4,6 +4,8 @@ Dataset V2.1 memuat 260 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mo
 
 Kelompok `lintas` menambah 20 kasus pengembangan di `scripts/lintas.txt`. Setiap baris berisi ID tetap, kriteria, dan prompt. Gunakan kelompok ini untuk meninjau ketepatan isi dan perilaku lintas bidang. Misalnya, bandingkan tanggapan saat pengguna hanya menyindir gangguan layanan dengan tanggapan saat pengguna secara eksplisit meminta bantuan. Jangan gabungkan hasilnya dengan skor uji akhir `test`.
 
+Pada V2.3, kriteria `lintas-daerah` diperjelas agar jawaban menyebut arti “saya” dalam Melayu Riau. Prompt tetap sama. Hasil V2.1 di bawah memakai kriteria lama.
+
 ## Uji eksploratif V2.1
 
 Pembanding: V2 pada `d9d892f`. Setiap versi membaca 20 prompt dalam satu sesi tersendiri. Hasil dalam satu sesi bisa saling memengaruhi. Peninjauan contoh dilakukan dengan mengetahui versi. Angka kelulusan otomatis hanya mengukur kelengkapan keluaran dan literal yang ditandai.

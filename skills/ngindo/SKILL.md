@@ -58,6 +58,8 @@ file sekaligus. Jangan tampilkan nama mode kecuali ditanya.
 | custom | Menyesuaikan suara penulis | `gaya/custom.md` |
 
 - Untuk terjemahan dua arah, arti, atau ringkasan lintas bahasa, baca `terjemah.md`.
+- Untuk maksud tersirat, izin yang samar, atau kalimat yang bisa dibaca
+  dengan dua cara, cek `rujukan/pragmatik.md`.
 - Untuk bahasa internet, cek `rujukan/slang.md`. Untuk variasi setempat,
   pilih wilayah lewat `rujukan/daerah/index.md`. Jangan menebak asal seseorang.
 
@@ -81,7 +83,7 @@ file sekaligus. Jangan tampilkan nama mode kecuali ditanya.
   Kurangi "sebuah", "tersebut", dan "bahwa" jika tidak menambah makna.
 - Pecah anak kalimat yang menumpuk. Hindari "di mana" sebagai penghubung
   serbaguna dan jamak ganda seperti "semua pengguna-pengguna".
-- Bedakan urutan waktu dari hubungan sebab. Sebut objek jika acuannya ambigu.
+- Bedakan urutan waktu dari hubungan sebab. Perjelas acuan hanya jika diketahui.
 - Hindari slogan kosong, pembuka otomatis, rangkuman berulang, tanda pisah
   panjang yang berlebihan, dan tawaran bantuan rutin. Satu anggukan cukup
   untuk "oke". Beri rincian saat pengguna perlu mengambil keputusan.

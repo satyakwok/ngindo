@@ -6,15 +6,7 @@ Ngindo membantu kamu menulis dan menyunting teks bahasa Indonesia sesuai pembaca
 npx skills add satyakwok/ngindo
 ```
 
-![Tiga contoh jawaban dengan dan tanpa Ngindo V2: gaya bahasa, humor, dan balasan admin.](docs/assets/ngindo.gif)
-
-[Contoh dalam bentuk teks](examples/perbandingan.md) · [Cara pasang](#cara-pasang) · [13 mode](#pilih-mode)
-
-## Satu pesan, dua pembaca
-
-Misalnya, kamu minta:
-
-> Bro, bikinin pesan izin buat besok. Gw ada urusan keluarga.
+Misalnya, kamu mau izin kerja besok karena ada urusan keluarga. Coba minta Ngindo bikin dua versi pesannya.
 
 **Buat teman satu tim:**
 
@@ -23,6 +15,8 @@ Misalnya, kamu minta:
 **Buat HR:**
 
 > Saya ingin mengajukan izin tidak masuk kerja besok karena ada urusan keluarga. Terima kasih.
+
+[Bandingkan jawaban dengan dan tanpa Ngindo](examples/perbandingan.md) · [Lihat 13 mode](#pilih-mode)
 
 ## Cara pasang
 
@@ -103,7 +97,7 @@ Kamu bisa menggabungkan mode, misalnya `academic + kbbi` untuk menyunting abstra
 
 ## Status pengujian
 
-Uji lokal dengan `skills@1.13.1` memasang 29 file per salinan, termasuk lisensi. Folder pengujian tidak ikut terpasang. Kami belum menguji pemanggilan otomatis di setiap agent atau menjalankan `pasang.sh`. Arti dan penggunaan istilah daerah masih perlu dicek bersama penutur setempat.
+Uji lokal dengan `skills@1.13.1` membandingkan setiap file yang terpasang dengan sumbernya, termasuk lisensi. Folder pengujian tidak ikut terpasang. Kami belum menguji pemanggilan otomatis di setiap agent atau menjalankan `pasang.sh`. [Rujukan daerah](skills/ngindo/rujukan/daerah/index.md) masih perlu ditinjau penutur setempat.
 
 [Dataset pengujian](docs/benchmark.md) berisi 240 kasus awal dan 20 kasus tambahan lintas bidang. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
 

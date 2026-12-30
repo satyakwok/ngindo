@@ -20,6 +20,13 @@ Versi kedua mempertahankan “aku” dan tidak menambah intensitas dengan kata �
 
 **Dengan Ngindo:** Kalau yang panjang, bawa baju ganti ya?
 
+Di sini jawaban tanpa Ngindo lebih nyambung. Durasi tiga jam mengingatkan orang pada film panjang. Lompatan dari rapat ke baju ganti terasa terlalu jauh.
+
+**Dua alternatif yang diusulkan:**
+
+- **A:** “Singkat dari mana, itu udah setengah hari kerja.”
+- **B:** “Tiga jam? Itu rapat apa nonton Avengers?”
+
 ## Menanggapi keluhan
 
 > Balas keluhan "mantap, telat lagi" sebagai admin

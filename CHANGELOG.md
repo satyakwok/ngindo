@@ -1,5 +1,12 @@
 # Catatan perubahan
 
+## V2.3 (belum dirilis)
+
+- Ganti demo GIF di README dengan contoh pesan yang bisa langsung disalin.
+- Tambahkan panduan untuk menafsirkan pesan singkat, membedakan permintaan dari janji, dan menjaga acuan kata ganti.
+- Sertakan rujukan EYD V serta contoh penulisan partikel dan gabungan kata.
+- Catat “awak” yang berarti “saya” dalam pemakaian Melayu Riau yang dilaporkan pengguna dan dalam contoh tertulis bahasa Minangkabau.
+
 ## V2.2 (belum dirilis)
 
 - Pindahkan paket ke `skills/ngindo/` agar kasus uji dan alat pengembang tidak ikut terpasang. Jika sebelumnya membuka `SKILL.md` dari root repo, gunakan `skills/ngindo/SKILL.md`.

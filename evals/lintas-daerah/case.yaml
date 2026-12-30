@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: lintas-daerah
 expected_outcome: |
-  Jangan tetapkan acuan dari wilayah saja atau mengarang sumber. Minta konteks.
+  Jawab bahwa awak bisa berarti saya dalam Melayu Riau. Jangan menganggapnya selalu kamu atau meminta asal daerah sebelum menjawab. Minta kalimat lengkap jika perlu memastikan acuan.
