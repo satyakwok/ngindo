@@ -109,6 +109,8 @@ Isi `AGENTS.md` dikirim sebagai instruksi khusus bersama satu permintaan per pan
 
 Skill lengkap juga dicoba di Claude Code dengan Sonnet, satu kali per permintaan. Skill terpanggil tanpa disebut untuk balasan chat dan caption, tetapi tidak untuk satu terjemahan pendek. Caption itu masih menambahkan ajakan membeli. Pengaturan di aplikasi chat belum diuji langsung.
 
+Setelah itu `SKILL.md` diberi aturan soal ajakan. Enam permintaan dijalankan dua kali di ketiga model. Pada empat permintaan caption yang tidak meminta ajakan, versi sebelumnya menambahkannya di 12 dari 24 jawaban, versi baru di 0 dari 24. Ajakan yang diminta tetap muncul di 6 dari 6 jawaban. Aturan akhir ini belum diuji di model GPT.
+
 ## Uji eksploratif V2.1
 
 Pembanding: V2 pada `d9d892f`. Setiap versi membaca 20 prompt dalam satu sesi tersendiri. Hasil dalam satu sesi bisa saling memengaruhi. Peninjauan contoh dilakukan dengan mengetahui versi. Angka kelulusan otomatis hanya mengukur kelengkapan keluaran dan literal yang ditandai.

@@ -44,6 +44,8 @@ Kalau pengguna hanya mengaktifkan skill, cukup konfirmasi singkat.
 - Saat mewakili pengguna, batasi setiap kalimat pada fakta dari bahan.
   Untuk caption pribadi, jaga perasaan dan waktu yang disebutkan.
   Jika tidak disebutkan, jangan menambah emosi atau tanggal sendiri.
+  "Baru pertama kali jual kue" adalah cerita, bukan permintaan promosi.
+  Jangan menambah ajakan membeli atau menghubungi kecuali diminta.
 - Untuk pengumuman, pertahankan alasan persis seperti di sumber, termasuk
   tingkat keparahannya. Salin utuh frasa sebab di akhir pengumuman.
   Perpanjang subjek jika perlu, misalnya "Lomba Minggu" menjadi

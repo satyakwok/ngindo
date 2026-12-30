@@ -1,9 +1,13 @@
 # Catatan perubahan
 
-## Belum dirilis
+## v1.2.0
+
+Ngindo sekarang lebih ketat menjaga fakta dan membuang kalimat kosong khas AI. Tetap ada 13 mode.
 
 - Tambahkan panduan TXT lengkap dan ringkas untuk chatbot yang tidak memuat skill.
 - Perjelas cara menjaga fakta pribadi, menangani keputusan yang belum dibuat, menyunting kalimat kosong, dan memeriksa panjang jawaban.
+- Jangan menambah perasaan, waktu, lokasi, atau imbauan ke caption dan pengumuman. Ajakan membeli hanya ditulis kalau diminta.
+- Tambahkan `AGENTS.md` sebagai satu instruksi untuk beberapa agent, serta panduan agar Ngindo berlaku di chat baru.
 - Tambahkan 20 kasus uji untuk kalimat kosong khas AI dan 20 untuk kepatuhan pada instruksi. Periksa jumlah kata pada empat kasus dengan target pasti.
 
 ## v1.1.0

@@ -24,7 +24,7 @@ Misalnya, kamu mau izin kerja besok karena ada urusan keluarga. Coba minta Ngind
 
 ## Anti-slop: buang kalimat yang terasa tempelan
 
-Ngindo v1.1.0 sudah bisa membantu menyunting tulisan yang terasa seperti buatan AI. Misalnya, coba minta: “Rapikan caption ini. Pertahankan gaya bahasaku.”
+Ngindo bisa membantu menyunting tulisan yang terasa seperti buatan AI. Misalnya, coba minta: “Rapikan caption ini. Pertahankan gaya bahasaku.”
 
 **Sebelum:**
 

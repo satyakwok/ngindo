@@ -14,9 +14,9 @@ Balasan ke pembeli, deskripsi produk, dan caption toko. Ramah, cepat, dan jelas.
 
 ## Contoh
 
-Asal: "Rasakan kenyamanan maksimal dengan kaus premium kami yang berkualitas tinggi!"
+Asal: "Rasakan kenyamanan maksimal dengan kaus katun premium kami, hanya Rp85.000!"
 
-jualan (siap tayang): "Kaus. Hubungi kami untuk info ukuran dan harga."
+jualan (siap tayang): "Kaus katun, Rp85.000."
 
 Asal: "Mohon maaf atas ketidaknyamanan yang Anda alami."
 
