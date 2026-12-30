@@ -4,6 +4,7 @@
 
 - Perjelas `AGENTS.md` agar pembuka kosong seperti "Di era digital ini" ikut dihapus saat merapikan tulisan.
 - Di mode gaul, kenali dulu maksud komentar. Pujian singkat seperti "GOKIL WKWK" cukup dibalas terima kasih.
+- Di mode gaul, baca sindiran dan emoji dari isi post, dan jangan menebak sapaan seperti "bang" ke orang yang tidak dikenal.
 
 ## v1.2.0
 

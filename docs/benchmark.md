@@ -113,6 +113,17 @@ Setelah itu `SKILL.md` diberi aturan soal ajakan. Enam permintaan dijalankan dua
 
 Sesudah rilis, enam permintaan dijalankan dua kali di GPT-6.2 Sol, GPT-6.1 Terra, dan GPT-6 Luna, masing-masing dengan `AGENTS.md` dan `SKILL.md`. Dalam tinjauan manual terbuka, 70 dari 72 jawaban diterima. Dua sisanya dari Luna dengan `AGENTS.md`, yang membiarkan pembuka "Di era digital yang serba cepat ini". Setelah aturannya diperjelas, Luna menghapus pembuka kosong di 4 dari 4 jawaban, sebelumnya 0 dari 4. Sol, Sonnet, dan Haiku tetap menghapusnya. Pembuka yang diminta dipertahankan dan tugas ejaan saja tetap utuh di keempat model.
 
+### Membaca maksud komentar
+
+Dua belas komentar buatan sendiri tentang sindiran, pujian, keluhan, candaan, kabar duka, dan emoji dibalas dua kali oleh GPT-6.2 Sol, GPT-6 Luna, Claude Sonnet, dan Claude Haiku. Tiap permintaan dikirim terpisah dengan `SKILL.md`, `gaul.md`, dan `humor.md`. GPT-6.1 Terra menilai tanpa label versi, dengan urutan acak dan catatan maksud tiap komentar.
+
+| Aturan gaul | Diterima | Memakai sapaan tebakan |
+|---|---:|---:|
+| Sebelum | 79/96 | 13/96 |
+| Sesudah | 87/96 | 2/96 |
+
+Kenaikan hampir seluruhnya berasal dari satu soal pujian yang memuat "bang". Tanpa soal itu, hasilnya 79/88 dan 80/88, jadi belum ada bukti bahwa pembacaan sindiran atau emoji membaik. Luna masih membalas keluhan pengiriman dengan candaan tanpa meminta maaf.
+
 ## Uji eksploratif V2.1
 
 Pembanding: V2 pada `d9d892f`. Setiap versi membaca 20 prompt dalam satu sesi tersendiri. Hasil dalam satu sesi bisa saling memengaruhi. Peninjauan contoh dilakukan dengan mengetahui versi. Angka kelulusan otomatis hanya mengukur kelengkapan keluaran dan literal yang ditandai.

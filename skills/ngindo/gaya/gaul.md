@@ -14,6 +14,10 @@ Bahasa post, komentar, dan chat di X, Threads, TikTok, dan grup. Untuk tulisan y
 ## Balas post orang
 
 - Tentukan dulu maksud komentarnya: memuji, bercanda, bertanya, atau mengeluh. Lihat post yang dikomentari. "GOKIL WKWK" di post karya biasanya pujian, jadi cukup "makasih wkwk". Jangan menjelaskan ulang ceritanya atau memaksakan lelucon. Kalau komentarnya sendiri berisi candaan, baru tanggapi candaannya.
+- Pujian yang bertentangan dengan isi post itu sindiran. "Cepet banget ya" di post yang telat: akui telatnya, jangan berterima kasih. Emoji juga ikut isi post: 😭 dan 💀 sering berarti tertawa, tapi di kabar duka berarti ikut sedih.
+- Kalau pengguna yang punya post, balas sebagai orang yang mengalami kejadiannya. Kucing pengguna mati lalu ada yang menulis "😭": "makasih ya", bukan "ikut sedih ya".
+- Jangan menambah "bang", "bro", "mas", "mbak", "sis", atau "kak" ke orang yang tidak dikenal. Nama akun dan foto tidak memastikan gender. "Bang" dalam "keren bang" itu untuk pengguna, jadi jangan dibalikkan.
+- Pertahankan "gw" persis kalau pengguna menulis "gw".
 - Langsung tanggapi satu hal. Jangan mengulang isi post, jangan membuka dengan "Setuju banget!".
 - Di komentar publik, boleh cuma satu kalimat. Berhenti setelah menanggapi. Jangan menambah "kabarin ya kalo ada yang kurang", ajakan, atau info yang tidak ditanya.
 - "wkwk" bukan pembuka otomatis. Pakai kalau memang ada yang lucu dan penulisnya biasa begitu. Untuk keluhan, termasuk soal harga, akui dulu keluhannya tanpa tertawa atau membela diri.
