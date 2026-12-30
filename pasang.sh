@@ -14,6 +14,6 @@ umask 022
 mkdir -p "$1"
 # mkdir gagal jika tujuan sudah ada, termasuk symlink.
 mkdir "$dest" || exit 1
-cp -R "$src/gaya" "$src/rujukan" "$src/terjemah" "$src/terjemah.md" "$dest/"
+cp -R "$src/gaya" "$src/rujukan" "$src/terjemah" "$src/terjemah.md" "$src/LICENSE" "$dest/"
 cp "$src/SKILL.md" "$dest/"
 printf 'Terpasang di %s\n' "$dest"

@@ -65,10 +65,11 @@ sh pasang.sh /path/absolut/ke/skills
 
 Skrip membuat folder `ngindo/` dan berhenti jika folder itu sudah ada. Kalau penyalinan gagal, periksa apakah ada file yang belum tersalin.
 
-Untuk instalasi manual, buat folder `ngindo/` di dalam folder skill agent. Salin lima entri berikut tanpa mengubah susunannya:
+Untuk instalasi manual, buat folder `ngindo/` di dalam folder skill agent. Salin file dan folder berikut tanpa mengubah susunannya:
 
 ```text
 ngindo/
+├── LICENSE
 ├── SKILL.md
 ├── gaya/
 ├── rujukan/
@@ -92,4 +93,8 @@ Ketemu kalimat yang terasa aneh? Kirim contoh permintaan, jawaban yang kamu dapa
 
 ## English quick start
 
-Ngindo adapts Indonesian writing to the audience and translates between Indonesian and English. Copy the five runtime entries listed above into a new `ngindo/` directory under your agent's skills folder. Try “Translate ‘belum dikirim’ into English” or “Use Ngindo professional for an Indonesian payment reminder.” Client support is still being tested.
+Ngindo adapts Indonesian writing to the audience and translates between Indonesian and English. Copy the files and folders listed above into a new `ngindo/` directory under your agent's skills folder. Try “Translate ‘belum dikirim’ into English” or “Use Ngindo professional for an Indonesian payment reminder.” Client support is still being tested.
+
+## Lisensi
+
+[MIT](LICENSE) © 2026 Satya Kwik Pianto.
