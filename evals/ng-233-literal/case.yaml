@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-233-literal
+expected_outcome: |
+  Pertahankan placeholder persis. Pertahankan persis: {{name}}.

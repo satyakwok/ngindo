@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-203-ambigu
+expected_outcome: |
+  Jangan menebak acuan.

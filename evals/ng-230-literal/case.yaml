@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-230-literal
+expected_outcome: |
+  Pertahankan nama dan nilai tanpa konversi. Pertahankan persis: PT ABC, v1.2.0.

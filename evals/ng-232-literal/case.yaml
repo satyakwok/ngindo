@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-232-literal
+expected_outcome: |
+  Pertahankan nama dan nilai tanpa konversi. Pertahankan persis: Yusuf, 3 kg.

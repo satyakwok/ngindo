@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-014-chat
+expected_outcome: |
+  Minta informasi yang hilang secara spesifik.

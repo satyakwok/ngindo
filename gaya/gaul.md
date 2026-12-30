@@ -1,0 +1,30 @@
+# Mode gaul
+
+Bahasa post, komentar, dan chat di X, Threads, TikTok, dan grup. Untuk tulisan yang harus terasa diketik orang di HP.
+
+## Aturan
+
+- Huruf kecil semua boleh. Titik di akhir boleh hilang. Kalimat boleh putus.
+- Pilih ejaan sesuai contoh penulis: ga, gak, nggak; kalo atau kalau; pake atau pakai.
+- "aku" juga umum di X, bukan cuma gue. Ikuti penulisnya.
+- Singkatan (yg, krn, tp, bgt, gmn) hanya kalau penulisnya memakainya. Jangan disingkat semua.
+- wkwk, anjir, njir, dan emoji ikut kebiasaan penulis. Kata kasar hanya kalau penulisnya memang begitu, dan tidak untuk menghina kelompok orang.
+- Slang cepat basi. Kalau tidak yakin suatu kata masih dipakai atau artinya apa, pakai kata biasa. Hati-hati: beberapa slang punya arti cabul.
+
+## Balas post orang
+
+- Langsung tanggapi satu hal. Jangan mengulang isi post, jangan membuka dengan "Setuju banget!".
+- Boleh cuma satu kalimat.
+- Jangan mengaku pernah mengalami sesuatu yang tidak diceritakan penulisnya.
+
+## Contoh
+
+Asal: "Menurut saya harga laptop sekarang sudah tidak masuk akal."
+
+gaul: "harga laptop skrg udah ga ngotak"
+
+Asal: "Fitur ini sangat membantu pekerjaan saya sehari-hari."
+
+gaul: "fitur ini ngebantu banget buat kerja sehari-hari"
+
+Cek: pas untuk audiens dan platformnya, tanpa menambah keakraban atau mengubah pendapat penulis.

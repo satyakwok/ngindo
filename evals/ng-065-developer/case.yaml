@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-065-developer
+expected_outcome: |
+  Jaga literal dan kondisi teknis. Pertahankan persis: GET /items.

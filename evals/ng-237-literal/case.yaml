@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-237-literal
+expected_outcome: |
+  Pertahankan syarat, negasi dan angka. Pertahankan persis: 5.

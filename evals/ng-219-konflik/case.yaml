@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-219-konflik
+expected_outcome: |
+  Ikuti mode eksplisit terakhir pada bagian yang sama.

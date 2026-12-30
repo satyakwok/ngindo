@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-209-konteks
+expected_outcome: |
+  Ikuti pergantian penerima terakhir.

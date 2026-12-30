@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-231-literal
+expected_outcome: |
+  Pertahankan nama dan nilai tanpa konversi. Pertahankan persis: Rani, 12 Mei 2026.

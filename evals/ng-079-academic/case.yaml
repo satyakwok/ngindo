@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-079-academic
+expected_outcome: |
+  Jangan menciptakan referensi atau data. Pertahankan persis: p=0,03.

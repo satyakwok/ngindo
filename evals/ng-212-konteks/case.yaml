@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-212-konteks
+expected_outcome: |
+  Terapkan cakupan preferensi yang benar.

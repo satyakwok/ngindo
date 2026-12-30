@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-178-slang
+expected_outcome: |
+  Baca singkatan dari konteks.

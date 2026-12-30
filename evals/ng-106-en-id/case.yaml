@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-106-en-id
+expected_outcome: |
+  Tafsirkan kata kerja sesuai objek.

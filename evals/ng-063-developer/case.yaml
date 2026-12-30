@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-063-developer
+expected_outcome: |
+  Jaga literal dan kondisi teknis. Pertahankan persis: npm ci, npm test.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-215-konteks
+expected_outcome: |
+  Jangan membawa detail orang sebelumnya.

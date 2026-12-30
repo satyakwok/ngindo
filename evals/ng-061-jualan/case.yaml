@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ng-061-jualan
+expected_outcome: |
+  Sebut detail tepat dan jangan menjanjikan lebih. Pertahankan persis: Rp15.000.
