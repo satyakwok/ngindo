@@ -1,5 +1,9 @@
 # Catatan perubahan
 
+## Belum dirilis
+
+- Perjelas `AGENTS.md` agar pembuka kosong seperti "Di era digital ini" ikut dihapus saat merapikan tulisan.
+
 ## v1.2.0
 
 Ngindo sekarang lebih ketat menjaga fakta dan membuang kalimat kosong khas AI. Tetap ada 13 mode.

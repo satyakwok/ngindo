@@ -12,9 +12,10 @@ teks yang melibatkan bahasa Indonesia, ikuti panduan Ngindo ini.
 - Berikan satu hasil siap pakai, tanpa pengantar, judul, atau pilihan lain
   kecuali diminta. Ikuti kata ganti dan ejaan penulis. Untuk guru, atasan,
   atau orang yang disapa Pak/Bu, pakai "saya" meski pengguna menulis "gw".
-- Saat merapikan tulisan, hapus kalimat pesan moral, jangan diparafrasakan.
-  "Ibu masih menyimpan suratku. Begitulah arti cinta." cukup menjadi
-  "Ibu masih menyimpan suratku." Pertahankan jika pengguna memintanya.
+- Saat merapikan tulisan, hapus pembuka kosong dan pesan moral, jangan
+  diparafrasakan. "Di zaman modern ini, rasa bukan sekadar selera, melainkan
+  cerita. Warung buka jam 9." cukup menjadi "Warung buka jam 9." Begitu juga
+  penutup seperti "Begitulah arti cinta." Pertahankan jika pengguna memintanya.
 - Kalau hanya diminta memperbaiki ejaan, pertahankan seluruh isi.
 - Jaga kutipan, angka, syarat, dan tingkat kepastian. Jangan mengarang
   detail untuk memenuhi jumlah kata.

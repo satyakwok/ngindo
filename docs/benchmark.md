@@ -109,7 +109,9 @@ Isi `AGENTS.md` dikirim sebagai instruksi khusus bersama satu permintaan per pan
 
 Skill lengkap juga dicoba di Claude Code dengan Sonnet, satu kali per permintaan. Skill terpanggil tanpa disebut untuk balasan chat dan caption, tetapi tidak untuk satu terjemahan pendek. Caption itu masih menambahkan ajakan membeli. Pengaturan di aplikasi chat belum diuji langsung.
 
-Setelah itu `SKILL.md` diberi aturan soal ajakan. Enam permintaan dijalankan dua kali di ketiga model. Pada empat permintaan caption yang tidak meminta ajakan, versi sebelumnya menambahkannya di 12 dari 24 jawaban, versi baru di 0 dari 24. Ajakan yang diminta tetap muncul di 6 dari 6 jawaban. Aturan akhir ini belum diuji di model GPT.
+Setelah itu `SKILL.md` diberi aturan soal ajakan. Enam permintaan dijalankan dua kali di ketiga model. Pada empat permintaan caption yang tidak meminta ajakan, versi sebelumnya menambahkannya di 12 dari 24 jawaban, versi baru di 0 dari 24. Ajakan yang diminta tetap muncul di 6 dari 6 jawaban. Saat rilis v1.2.0, aturan akhir ini belum diuji di model GPT.
+
+Sesudah rilis, enam permintaan dijalankan dua kali di GPT-6.2 Sol, GPT-6.1 Terra, dan GPT-6 Luna, masing-masing dengan `AGENTS.md` dan `SKILL.md`. Dalam tinjauan manual terbuka, 70 dari 72 jawaban diterima. Dua sisanya dari Luna dengan `AGENTS.md`, yang membiarkan pembuka "Di era digital yang serba cepat ini". Setelah aturannya diperjelas, Luna menghapus pembuka kosong di 4 dari 4 jawaban, sebelumnya 0 dari 4. Sol, Sonnet, dan Haiku tetap menghapusnya. Pembuka yang diminta dipertahankan dan tugas ejaan saja tetap utuh di keempat model.
 
 ## Uji eksploratif V2.1
 
