@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-berita
+expected_outcome: |
+  Bedakan laporan warga dari konfirmasi, pertahankan status pemeriksaan tanpa mengklaim penyebab.

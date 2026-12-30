@@ -1,6 +1,16 @@
 # Ngindo
 
-Ngindo membantu kamu menulis dalam bahasa Indonesia dengan gaya yang pas buat pembacanya.
+Ngindo membantu kamu menulis dan menyunting teks bahasa Indonesia sesuai pembacanya. Kamu juga bisa menerjemahkan teks dari bahasa Inggris ke bahasa Indonesia dan sebaliknya.
+
+```sh
+npx skills add satyakwok/ngindo
+```
+
+![Tiga contoh jawaban dengan dan tanpa Ngindo V2: gaya bahasa, humor, dan balasan admin.](docs/assets/ngindo.gif)
+
+[Contoh dalam bentuk teks](examples/perbandingan.md) · [Cara pasang](#cara-pasang) · [13 mode](#pilih-mode)
+
+## Satu pesan, dua pembaca
 
 Misalnya, kamu minta:
 
@@ -14,11 +24,20 @@ Misalnya, kamu minta:
 
 > Saya ingin mengajukan izin tidak masuk kerja besok karena ada urusan keluarga. Terima kasih.
 
-Kamu juga bisa pakai Ngindo untuk merapikan tulisan atau menerjemahkan teks dari bahasa Inggris ke bahasa Indonesia dan sebaliknya.
-
 ## Cara pasang
 
-Pakai agent yang mendukung Agent Skills. Cek dulu lokasi folder `skills` di dokumentasi agent yang kamu pakai.
+Jalankan perintah di atas dari folder proyek, lalu pilih agent dan lokasi pemasangan. Untuk CLI `skills` versi 1.13.1, gunakan Node.js 22.20 atau lebih baru.
+
+Untuk memeriksa daftar skill tanpa memasangnya:
+
+```sh
+npx skills add satyakwok/ngindo --list
+```
+
+<details>
+<summary>Pasang tanpa Node.js</summary>
+
+Cari lokasi folder `skills` di dokumentasi agent. Di Linux atau macOS, ganti `/path/absolut/ke/skills` dengan lokasi folder itu.
 
 ```sh
 git clone https://github.com/satyakwok/ngindo.git
@@ -26,12 +45,7 @@ cd ngindo
 sh pasang.sh /path/absolut/ke/skills
 ```
 
-Ganti `/path/absolut/ke/skills` dengan lokasi folder tadi. Skrip akan membuat folder `ngindo` di dalamnya. Kalau folder `ngindo` sudah ada, skrip berhenti supaya salinan lama tetap utuh.
-
-<details>
-<summary>Pasang manual tanpa skrip</summary>
-
-Buat folder `ngindo` di dalam folder `skills`. Salin file dan folder berikut dari repo:
+Skrip berhenti jika folder `ngindo` sudah ada. Untuk memasang secara manual di sistem apa pun, salin folder [skills/ngindo](skills/ngindo) ke dalam folder `skills` milik agent. Susunannya seperti ini:
 
 ```text
 ngindo/
@@ -57,6 +71,7 @@ Langsung bilang apa yang kamu butuhkan dan siapa yang akan membacanya. Kalau sud
 | Mode developer + slow, jelasin `401` | Server belum bisa memastikan siapa kamu. Coba cek apakah kamu sudah login. |
 | Terjemahkan "Pembayaran belum diterima" ke Inggris | Payment hasn't been received yet. |
 | Mode professional, tolak perubahan harga tanpa memberi alasan | Maaf, kami belum bisa menyetujui harga baru ini. |
+| Omzet 12 juta, harga pokok barang terjual 9 juta. Berapa laba bersihnya? | Laba kotornya Rp3 juta. Untuk menghitung laba bersih, kita masih perlu tahu biaya lain dan pajaknya. |
 
 Mau mengikuti gaya tulisanmu sendiri? Beri contoh dan pisahkan dari pesan yang ingin kamu tulis.
 
@@ -88,13 +103,13 @@ Kamu bisa menggabungkan mode, misalnya `academic + kbbi` untuk menyunting abstra
 
 ## Status pengujian
 
-V2 masih dalam pengembangan. Skrip pemasangan dan pemanggilan otomatis di berbagai agent belum diuji langsung. Arti dan penggunaan istilah daerah masih perlu dicek bersama penutur setempat.
+Uji lokal dengan `skills@1.13.1` memasang 29 file per salinan, termasuk lisensi. Folder pengujian tidak ikut terpasang. Kami belum menguji pemanggilan otomatis di setiap agent atau menjalankan `pasang.sh`. Arti dan penggunaan istilah daerah masih perlu dicek bersama penutur setempat.
 
-Dari [240 kasus uji](docs/benchmark.md), kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
+[Dataset pengujian](docs/benchmark.md) berisi 240 kasus awal dan 20 kasus tambahan lintas bidang. Pada uji awal V2, kami mencoba 24 permintaan yang sama dengan dan tanpa Ngindo. Kedua versi lolos pemeriksaan otomatis. Total panjang jawaban turun dari 246 kata tanpa Ngindo menjadi 190 kata dengan V2. Kami belum menilai kualitas bahasa untuk seluruh kasus.
 
 ## Ikut berkontribusi
 
-Ketemu kalimat yang terasa aneh? Kirim contoh permintaan, jawaban yang kamu dapat, dan versi yang menurutmu lebih pas. Samarkan data pribadi dulu.
+Ketemu kalimat yang terasa aneh? [Kirim contohnya](https://github.com/satyakwok/ngindo/issues/new/choose) beserta permintaan awal dan versi yang menurutmu lebih pas. Samarkan data pribadi dulu.
 
 [Panduan kontribusi](CONTRIBUTING.md) · [Kode etik](CODE_OF_CONDUCT.md) · [Catatan perubahan](CHANGELOG.md)
 

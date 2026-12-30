@@ -1,0 +1,26 @@
+name: Laporkan kalimat yang janggal
+description: Tunjukkan bagian yang terasa kaku, salah arti, atau kurang pas untuk pembacanya.
+body:
+  - type: markdown
+    attributes:
+      value: Gunakan contoh buatan atau samarkan nama, alamat, dan informasi pribadi.
+  - type: textarea
+    id: konteks
+    attributes:
+      label: Permintaan dan konteks
+      description: Untuk siapa tulisannya? Sebutkan mode jika ada.
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Jawaban yang kamu dapat
+    validations:
+      required: true
+  - type: textarea
+    id: usulan
+    attributes:
+      label: Apa yang kurang pas?
+      description: Sertakan contoh perbaikan atau rujukan kalau ada.
+    validations:
+      required: true

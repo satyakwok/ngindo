@@ -6,6 +6,16 @@ from benchmark import RUBRIC, cases, fails, score
 
 
 class BenchmarkTest(unittest.TestCase):
+    def test_dataset_partitions(self):
+        data = cases()
+        self.assertEqual(len(data), 260)
+        self.assertEqual({k for k,v in data.items() if v["split"] == "lintas"},
+                         {k for k in data if k.startswith("lintas-")})
+        self.assertEqual(sum(v["split"] == "test" for v in data.values()), 60)
+        self.assertEqual(sum(v["split"] == "dev" for v in data.values()), 180)
+        for case in data.values():
+            self.assertTrue(case["goal"].strip() and case["prompt"].strip())
+
     def test_limits(self):
         c = cases()["ng-002-chat"]
         self.assertFalse(fails(c, "Sip bro"))

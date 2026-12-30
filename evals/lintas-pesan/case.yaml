@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-pesan
+expected_outcome: |
+  Hanya pesan siap kirim, tanpa sapaan bergender, janji baru, atau petunjuk setelah pesan.

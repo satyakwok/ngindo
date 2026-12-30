@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-keuangan
+expected_outcome: |
+  Bedakan laba kotor tiga juta dari laba bersih yang belum bisa dihitung.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-katalog
+expected_outcome: |
+  Hanya caption siap unggah, tanpa kolom kosong, catatan, atau spesifikasi rekaan. Pertahankan persis: Rp45.000.

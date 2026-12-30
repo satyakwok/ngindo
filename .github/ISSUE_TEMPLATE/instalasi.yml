@@ -1,0 +1,16 @@
+name: Laporkan masalah instalasi
+description: Ngindo gagal dipasang atau tidak muncul di daftar skill.
+body:
+  - type: input
+    id: lingkungan
+    attributes:
+      label: Sistem operasi, agent, dan versinya
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Cara memasang dan hasilnya
+      description: Sertakan perintah dan pesan error. Hapus token, nama pengguna, dan lokasi folder pribadi.
+    validations:
+      required: true

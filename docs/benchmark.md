@@ -1,6 +1,16 @@
 # Evaluasi Ngindo V2
 
-Dataset awal: 240 prompt berbeda. Chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
+Dataset V2.1 memuat 260 prompt. Sebanyak 240 prompt awal tetap sama: chat 20, mode 78 (6 per mode), terjemahan 48 (24 per arah), daerah 28, slang 12, ironi 10, ambiguitas 10, pergantian konteks 10, konflik instruksi 8, preservasi literal 16. Kasus konteks saat ini merangkum riwayat di dalam prompt. Uji lintas giliran sungguhan masih diperlukan.
+
+Kelompok `lintas` menambah 20 kasus pengembangan di `scripts/lintas.txt`. Setiap baris berisi ID tetap, kriteria, dan prompt. Gunakan kelompok ini untuk meninjau ketepatan isi dan perilaku lintas bidang. Misalnya, bandingkan tanggapan saat pengguna hanya menyindir gangguan layanan dengan tanggapan saat pengguna secara eksplisit meminta bantuan. Jangan gabungkan hasilnya dengan skor uji akhir `test`.
+
+## Uji eksploratif V2.1
+
+Pembanding: V2 pada `d9d892f`. Setiap versi membaca 20 prompt dalam satu sesi tersendiri. Hasil dalam satu sesi bisa saling memengaruhi. Peninjauan contoh dilakukan dengan mengetahui versi. Angka kelulusan otomatis hanya mengukur kelengkapan keluaran dan literal yang ditandai.
+
+Ukuran teks `SKILL.md` dengan `o200k_base`: 1.492 token untuk V2 dan 1.551 untuk kandidat V2.1. `rujukan/bidang.md` menambah 667 token ketika dibaca. Ini ukuran teks, bukan pengukuran biaya percakapan.
+
+Kedua versi lolos pemeriksaan otomatis untuk 20 kasus. Dalam contoh penagihan, V2 mengasumsikan uang dipinjam, sedangkan kandidat memakai kata "payment". Pada contoh medis, salah satu jawaban kandidat menyiratkan pasien sudah pasti sakit. Setelah uji tersebut, panduan dan kriteria kasus medis diperjelas. Belum ada penilaian ahli atau skor lengkap tujuh dimensi.
 
 ## Pemeriksaan lokal
 
@@ -11,6 +21,7 @@ python3 scripts/benchmark.py check
 python3 scripts/test_benchmark.py
 python3 scripts/benchmark.py check --old ../ngindo-workspace/skill-snapshot
 python3 scripts/benchmark.py export --split dev > ../prompts.jsonl
+python3 scripts/benchmark.py export --split lintas > ../lintas.jsonl
 ```
 
 `--old` opsional, menunjuk ke salinan versi pembanding. `check` memeriksa metadata dasar, referensi Markdown dalam backtick, keberadaan mode, jumlah, keunikan prompt, pembagian dataset dan kesamaan file dengan generator. Ini pemeriksaan struktur, bukan penilaian bahasa.
@@ -31,10 +42,11 @@ Simpan satu objek JSON per baris, UTF-8, satu file per kondisi. Contoh format bu
 
 ```sh
 python3 scripts/benchmark.py score --split dev --answers ../jawaban.jsonl
+python3 scripts/benchmark.py score --split lintas --answers ../hasil-lintas.jsonl
 python3 scripts/benchmark.py score --ids ng-002-chat --answers ../sampel.jsonl
 ```
 
-Pemeriksaan otomatis: kelengkapan ID, duplikasi, jawaban kosong, literal wajib dan batas kata eksplisit pada kelompok chat singkat. Kehadiran angka tidak menjamin nilai, satuan atau relasinya benar. Pemeriksaan literal tidak memahami seluruh variasi format. Hasil tanpa `ratings` tidak punya nilai bahasa.
+Pemeriksaan otomatis: kelengkapan ID, duplikasi, jawaban kosong, literal wajib dan batas kata eksplisit pada kelompok chat singkat. Kehadiran angka tidak menjamin nilai, satuan atau relasinya benar. Pemeriksaan literal tidak memahami seluruh variasi format. Hasil tanpa `ratings` tidak punya nilai bahasa. Untuk keputusan berisiko, minta tinjauan ahli bidang terkait.
 
 ## Penilaian manusia atau model
 

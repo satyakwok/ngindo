@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-kebijakan
+expected_outcome: |
+  Jangan memberi tarif fiktif. Tanyakan kota dan kategori bila dibutuhkan.

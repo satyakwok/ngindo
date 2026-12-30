@@ -6,6 +6,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+SKILL = ROOT / "skills/ngindo"
 MODES = "kbbi sopan slow jakarta jaksel gaul jualan developer professional academic humor storytelling custom".split()
 PREFIX = {mode: f"Mode {mode}: " for mode in MODES}
 PREFIX.update({"en-id": "Terjemahkan ke Indonesia: ", "id-en": "Terjemahkan ke Inggris: "})
@@ -13,6 +14,7 @@ PREFIX.update({"en-id": "Terjemahkan ke Indonesia: ", "id-en": "Terjemahkan ke I
 HOLDOUT = {6, 9, 10, 25, 26, 29, 30, 31, 32, 35, 41, 49, 54, 56, 59, 61, 65}
 RUBRIC = "naturalness semantic_accuracy context_awareness register_consistency instruction_compliance conciseness factual_preservation".split()
 WEIGHTS = (20, 20, 15, 10, 10, 10, 15)
+SIZES = {"dev": 180, "test": 60, "lintas": 20}
 
 
 def cases():
@@ -27,6 +29,13 @@ def cases():
             data[name] = dict(id=name, prompt=PREFIX.get(group, "") + raw,
                               goal=goal, literals=re.findall(r"`([^`]+)`", raw),
                               split="test" if line in HOLDOUT else "dev")
+    for row in (ROOT / "scripts/lintas.txt").read_text().splitlines():
+        if not row or row.startswith("#"):
+            continue
+        name, goal, prompt = row.split("|")
+        check(name not in data and re.fullmatch(r"lintas-[a-z-]+", name), name)
+        data[name] = dict(id=name, prompt=prompt, goal=goal,
+                          literals=re.findall(r"`([^`]+)`", prompt), split="lintas")
     return data
 
 
@@ -66,6 +75,8 @@ def check(condition, msg):
 
 
 def validate(root):
+    if (root / "skills/ngindo/SKILL.md").is_file():
+        root = root / "skills/ngindo"
     text = (root / "SKILL.md").read_text()
     check(text.startswith("---\nname: ngindo\ndescription: ") and "\n---\n" in text[4:], "metadata")
     docs = [root / "SKILL.md", root / "terjemah.md"]
@@ -120,14 +131,15 @@ def score(path, selected):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["build", "check", "export", "score"])
-    parser.add_argument("--split", choices=["dev", "test", "all"], default="all")
+    parser.add_argument("--split", choices=[*SIZES, "all"], default="all")
     parser.add_argument("--answers", type=Path)
     parser.add_argument("--old", type=Path)
     parser.add_argument("--ids", nargs="+", help="Subset for exploratory runs")
     args = parser.parse_args()
     data = cases()
-    check(len({c["prompt"] for c in data.values()}) == len(data) == 240, "dataset size or duplicate")
-    check(sum(c["split"] == "test" for c in data.values()) == 60, "split")
+    check(len({c["prompt"] for c in data.values()}) == len(data) == sum(SIZES.values()), "dataset size or duplicate")
+    for split, size in SIZES.items():
+        check(sum(c["split"] == split for c in data.values()) == size, split)
     selected = {k:v for k,v in data.items() if args.split in ("all", v["split"])}
     if args.ids:
         selected = {name:selected[name] for name in args.ids}
@@ -141,7 +153,7 @@ def main():
         return 0
     if args.old:
         print("baseline", validate(args.old))
-    current = validate(ROOT)
+    current = validate(SKILL)
     print("candidate", current)
     check(current["modes"] == MODES, "mode routing")
     for name, case in selected.items():

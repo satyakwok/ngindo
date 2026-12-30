@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lintas-logistik
+expected_outcome: |
+  Pisahkan estimasi pengiriman dari jaminan tiba dan pertahankan awal perhitungan. Pertahankan persis: 2.

@@ -8,7 +8,7 @@ case "$1" in
   /*) ;;
   *) echo 'Gunakan path absolut.' >&2; exit 2 ;;
 esac
-src=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)
+src=$(CDPATH='' cd -P "$(dirname "$0")/skills/ngindo" && pwd)
 dest=$1/ngindo
 umask 022
 mkdir -p "$1"

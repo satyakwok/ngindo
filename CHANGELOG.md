@@ -1,5 +1,18 @@
 # Catatan perubahan
 
+## V2.2 (belum dirilis)
+
+- Pindahkan paket ke `skills/ngindo/` agar kasus uji dan alat pengembang tidak ikut terpasang. Jika sebelumnya membuka `SKILL.md` dari root repo, gunakan `skills/ngindo/SKILL.md`.
+- Tambahkan demo, contoh hasil dalam bentuk teks dan panduan pemasangan lewat `npx`.
+- Siapkan pemeriksaan struktur, tautan lokal, kasus uji, dan isi paket hasil instalasi pada setiap pull request. Sediakan formulir untuk melaporkan masalah bahasa dan instalasi.
+
+## V2.1 (belum dirilis)
+
+- Bedakan curhat, sindiran, permintaan bantuan, dan keadaan yang berisiko.
+- Pisahkan teks siap kirim dari templat. Pertahankan maksud penagihan dan waktu dalam terjemahan.
+- Tambahkan panduan untuk menjelaskan angka, membandingkan pilihan, menilai bukti, dan menyampaikan risiko sesuai kebutuhan pembaca.
+- Tambahkan 20 kasus lintas bidang. ID dan pembagian 240 kasus awal tetap sama.
+
 ## V2 (belum dirilis)
 
 - Pemilihan ragam mempertimbangkan penerima, tujuan, cakupan instruksi, dan contoh penulis.
